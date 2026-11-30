@@ -1,0 +1,102 @@
+{
+  "kind": "news",
+  "date": "2026-11-30",
+  "set": 2,
+  "tag": "뉴스",
+  "title": "오늘의 부동산 뉴스 (2026.11.30)",
+  "date_label": "2026.11.30",
+  "news_items": [
+    {
+      "title": "서울 주택 인허가 44% 늘었지만 준공은 15% 감소",
+      "link": "https://www.mk.co.kr/article/12221511",
+      "naver_link": "https://n.news.naver.com/mnews/article/009/0005770803?sid=101",
+      "press": "매일경제",
+      "published": "2026-11-30T11:23:00+09:00",
+      "date_label": "2026.11.30 11:23",
+      "score": 9,
+      "tag": "시장"
+    },
+    {
+      "title": "전세사기 대응부터 주거복지 정책까지…서울시복지재단 안내서",
+      "link": "https://www.yna.co.kr/view/AKR20261130058700004?input=1195m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016470960?sid=102",
+      "press": "연합뉴스",
+      "published": "2026-11-30T11:15:00+09:00",
+      "date_label": "2026.11.30 11:15",
+      "score": 9,
+      "tag": "정책"
+    },
+    {
+      "title": "LH, 5년간 수도권 공공주택 50만가구 착공…182조원 발주 ‘역대 최대’...",
+      "link": "https://biz.heraldcorp.com/article/10953483?ref=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/016/0002730198?sid=101",
+      "press": "헤럴드경제",
+      "published": "2026-11-30T09:57:00+09:00",
+      "date_label": "2026.11.30 09:57",
+      "score": 9,
+      "tag": "정책"
+    },
+    {
+      "title": "중견주택업계, 12월 전국 15곳서 9731가구 공급",
+      "link": "https://view.asiae.co.kr/article/2026113010591760420",
+      "naver_link": "https://n.news.naver.com/mnews/article/277/0005849563?sid=101",
+      "press": "아시아경제",
+      "published": "2026-11-30T10:59:00+09:00",
+      "date_label": "2026.11.30 10:59",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "세경아파트 재건축조합 정비기반시설 설치공사 용역업체 선정 입찰공고",
+      "link": "https://www.arunews.com/news/articleView.html?idxno=70167",
+      "naver_link": "https://www.arunews.com/news/articleView.html?idxno=70167",
+      "press": "한국주택경제",
+      "published": "2026-11-30T10:38:00+09:00",
+      "date_label": "2026.11.30 10:38",
+      "score": 6,
+      "tag": "정책"
+    }
+  ],
+  "notes": [],
+  "ok": true,
+  "problems": [],
+  "cards": [
+    "cards/01.jpg",
+    "cards/02.jpg",
+    "cards/03.jpg",
+    "cards/04.jpg",
+    "cards/05.jpg",
+    "cards/06.jpg"
+  ],
+  "styles": {
+    "1": [
+      "cards/01.jpg",
+      "cards/02.jpg",
+      "cards/03.jpg",
+      "cards/04.jpg",
+      "cards/05.jpg",
+      "cards/06.jpg"
+    ],
+    "2": [
+      "cards-buto/01.jpg",
+      "cards-buto/02.jpg",
+      "cards-buto/03.jpg",
+      "cards-buto/04.jpg",
+      "cards-buto/05.jpg",
+      "cards-buto/06.jpg"
+    ]
+  },
+  "caption": "오늘의 부동산 뉴스 (2026.11.30)\n\n1. 서울 주택 인허가 44% 늘었지만 준공은 15% 감소 — 매일경제\n   https://www.mk.co.kr/article/12221511\n2. 전세사기 대응부터 주거복지 정책까지…서울시복지재단 안내서 — 연합뉴스\n   https://www.yna.co.kr/view/AKR20261130058700004?input=1195m\n3. LH, 5년간 수도권 공공주택 50만가구 착공…182조원 발주 ‘역대 최대’... — 헤럴드경제\n   https://biz.heraldcorp.com/article/10953483?ref=naver\n4. 중견주택업계, 12월 전국 15곳서 9731가구 공급 — 아시아경제\n   https://view.asiae.co.kr/article/2026113010591760420\n5. 세경아파트 재건축조합 정비기반시설 설치공사 용역업체 선정 입찰공고 — 한국주택경제\n   https://www.arunews.com/news/articleView.html?idxno=70167\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
+  "caption_problems": [],
+  "embargo": null,
+  "license": null,
+  "badge": "",
+  "source_urls": [
+    "https://www.mk.co.kr/article/12221511",
+    "https://www.yna.co.kr/view/AKR20261130058700004?input=1195m",
+    "https://biz.heraldcorp.com/article/10953483?ref=naver",
+    "https://view.asiae.co.kr/article/2026113010591760420",
+    "https://www.arunews.com/news/articleView.html?idxno=70167"
+  ],
+  "created_at": "2026-11-30T12:03:54.007773+09:00"
+}
