@@ -1,0 +1,102 @@
+{
+  "kind": "news",
+  "date": "2026-12-01",
+  "set": 2,
+  "tag": "뉴스",
+  "title": "오늘의 부동산 뉴스 (2026.12.01)",
+  "date_label": "2026.12.01",
+  "news_items": [
+    {
+      "title": "김은혜 위원장 “종부세·재건축 부담금 폐지…주거 사다리 복원 특별법...",
+      "link": "https://www.mk.co.kr/article/12222745",
+      "naver_link": "https://n.news.naver.com/mnews/article/009/0005771566?sid=102",
+      "press": "매일경제",
+      "published": "2026-12-01T14:40:00+09:00",
+      "date_label": "2026.12.01 14:40",
+      "score": 9,
+      "tag": "정책"
+    },
+    {
+      "title": "\"규제보다 공급\"…신간 '부동산 투자 불변 3대 법칙'",
+      "link": "https://www.hankyung.com/article/2026120125906",
+      "naver_link": "https://n.news.naver.com/mnews/article/015/0005360540?sid=103",
+      "press": "한국경제",
+      "published": "2026-12-01T17:21:00+09:00",
+      "date_label": "2026.12.01 17:21",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "오세훈 \"1주택자에도 세금폭탄…부동산 세제개편안 재검토해야\"",
+      "link": "https://www.yna.co.kr/view/AKR20261201085400004?input=1195m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016473542?sid=102",
+      "press": "연합뉴스",
+      "published": "2026-12-01T11:27:00+09:00",
+      "date_label": "2026.12.01 11:27",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "GH, 전세임대 입주민 의료돌봄 서비스 ‘지세봄’펼쳐",
+      "link": "https://biz.heraldcorp.com/article/10955819?ref=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/016/0002731180?sid=100",
+      "press": "헤럴드경제",
+      "published": "2026-12-01T18:47:00+09:00",
+      "date_label": "2026.12.01 18:47",
+      "score": 3,
+      "tag": "정책"
+    },
+    {
+      "title": "한국부동산원, '부동산테크' 전면 개편",
+      "link": "https://www.arunews.com/news/articleView.html?idxno=70276",
+      "naver_link": "https://www.arunews.com/news/articleView.html?idxno=70276",
+      "press": "한국주택경제",
+      "published": "2026-12-01T15:54:00+09:00",
+      "date_label": "2026.12.01 15:54",
+      "score": 3,
+      "tag": "정책"
+    }
+  ],
+  "notes": [],
+  "ok": true,
+  "problems": [],
+  "cards": [
+    "cards/01.jpg",
+    "cards/02.jpg",
+    "cards/03.jpg",
+    "cards/04.jpg",
+    "cards/05.jpg",
+    "cards/06.jpg"
+  ],
+  "styles": {
+    "1": [
+      "cards/01.jpg",
+      "cards/02.jpg",
+      "cards/03.jpg",
+      "cards/04.jpg",
+      "cards/05.jpg",
+      "cards/06.jpg"
+    ],
+    "2": [
+      "cards-buto/01.jpg",
+      "cards-buto/02.jpg",
+      "cards-buto/03.jpg",
+      "cards-buto/04.jpg",
+      "cards-buto/05.jpg",
+      "cards-buto/06.jpg"
+    ]
+  },
+  "caption": "오늘의 부동산 뉴스 (2026.12.01)\n\n1. 김은혜 위원장 “종부세·재건축 부담금 폐지…주거 사다리 복원 특별법... — 매일경제\n   https://www.mk.co.kr/article/12222745\n2. \"규제보다 공급\"…신간 '부동산 투자 불변 3대 법칙' — 한국경제\n   https://www.hankyung.com/article/2026120125906\n3. 오세훈 \"1주택자에도 세금폭탄…부동산 세제개편안 재검토해야\" — 연합뉴스\n   https://www.yna.co.kr/view/AKR20261201085400004?input=1195m\n4. GH, 전세임대 입주민 의료돌봄 서비스 ‘지세봄’펼쳐 — 헤럴드경제\n   https://biz.heraldcorp.com/article/10955819?ref=naver\n5. 한국부동산원, '부동산테크' 전면 개편 — 한국주택경제\n   https://www.arunews.com/news/articleView.html?idxno=70276\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
+  "caption_problems": [],
+  "embargo": null,
+  "license": null,
+  "badge": "",
+  "source_urls": [
+    "https://www.mk.co.kr/article/12222745",
+    "https://www.hankyung.com/article/2026120125906",
+    "https://www.yna.co.kr/view/AKR20261201085400004?input=1195m",
+    "https://biz.heraldcorp.com/article/10955819?ref=naver",
+    "https://www.arunews.com/news/articleView.html?idxno=70276"
+  ],
+  "created_at": "2026-12-01T19:21:01.929517+09:00"
+}
