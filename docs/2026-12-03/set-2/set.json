@@ -1,0 +1,102 @@
+{
+  "kind": "news",
+  "date": "2026-12-03",
+  "set": 2,
+  "tag": "뉴스",
+  "title": "오늘의 부동산 뉴스 (2026.12.03)",
+  "date_label": "2026.12.03",
+  "news_items": [
+    {
+      "title": "미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261202184651001?input=1195m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016477482?sid=100",
+      "press": "연합뉴스",
+      "published": "2026-12-02T23:17:00+09:00",
+      "date_label": "2026.12.02 23:17",
+      "score": 9,
+      "tag": "정책"
+    },
+    {
+      "title": "등록임대주택, LH에 팔면 양도세 2억 감면",
+      "link": "https://www.hankyung.com/article/2026120254411",
+      "naver_link": "https://n.news.naver.com/mnews/article/015/0005361152?sid=101",
+      "press": "한국경제",
+      "published": "2026-12-02T17:59:00+09:00",
+      "date_label": "2026.12.02 17:59",
+      "score": 9,
+      "tag": "정책"
+    },
+    {
+      "title": "노원구 첫 모아주택 조합 … 상계동에 아파트 347가구",
+      "link": "https://www.mk.co.kr/article/12224238",
+      "naver_link": "https://n.news.naver.com/mnews/article/009/0005772413?sid=101",
+      "press": "매일경제",
+      "published": "2026-12-02T17:37:00+09:00",
+      "date_label": "2026.12.02 17:37",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "안덕수 신임 국세청장 “자본시장·부동산·민생침해 탈세 엄정 대응”",
+      "link": "https://biz.heraldcorp.com/article/10957124?ref=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/016/0002731708?sid=101",
+      "press": "헤럴드경제",
+      "published": "2026-12-02T16:58:00+09:00",
+      "date_label": "2026.12.02 16:58",
+      "score": 3,
+      "tag": "정책"
+    },
+    {
+      "title": "주택임대인협회, 등록임대 세제특례 폐지에 헌법소원 추진",
+      "link": "https://www.segye.com/newsView/20261202515851?OutUrl=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/022/0004179888?sid=101",
+      "press": "세계일보",
+      "published": "2026-12-02T16:20:00+09:00",
+      "date_label": "2026.12.02 16:20",
+      "score": 3,
+      "tag": "정책"
+    }
+  ],
+  "notes": [],
+  "ok": true,
+  "problems": [],
+  "cards": [
+    "cards/01.jpg",
+    "cards/02.jpg",
+    "cards/03.jpg",
+    "cards/04.jpg",
+    "cards/05.jpg",
+    "cards/06.jpg"
+  ],
+  "styles": {
+    "1": [
+      "cards/01.jpg",
+      "cards/02.jpg",
+      "cards/03.jpg",
+      "cards/04.jpg",
+      "cards/05.jpg",
+      "cards/06.jpg"
+    ],
+    "2": [
+      "cards-buto/01.jpg",
+      "cards-buto/02.jpg",
+      "cards-buto/03.jpg",
+      "cards-buto/04.jpg",
+      "cards-buto/05.jpg",
+      "cards-buto/06.jpg"
+    ]
+  },
+  "caption": "오늘의 부동산 뉴스 (2026.12.03)\n\n1. 미래대응기금 신설·실거주 1주택 종부세 공제 14억…국회 통과(종합) — 연합뉴스\n   https://www.yna.co.kr/view/AKR20261202184651001?input=1195m\n2. 등록임대주택, LH에 팔면 양도세 2억 감면 — 한국경제\n   https://www.hankyung.com/article/2026120254411\n3. 노원구 첫 모아주택 조합 … 상계동에 아파트 347가구 — 매일경제\n   https://www.mk.co.kr/article/12224238\n4. 안덕수 신임 국세청장 “자본시장·부동산·민생침해 탈세 엄정 대응” — 헤럴드경제\n   https://biz.heraldcorp.com/article/10957124?ref=naver\n5. 주택임대인협회, 등록임대 세제특례 폐지에 헌법소원 추진 — 세계일보\n   https://www.segye.com/newsView/20261202515851?OutUrl=naver\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
+  "caption_problems": [],
+  "embargo": null,
+  "license": null,
+  "badge": "",
+  "source_urls": [
+    "https://www.yna.co.kr/view/AKR20261202184651001?input=1195m",
+    "https://www.hankyung.com/article/2026120254411",
+    "https://www.mk.co.kr/article/12224238",
+    "https://biz.heraldcorp.com/article/10957124?ref=naver",
+    "https://www.segye.com/newsView/20261202515851?OutUrl=naver"
+  ],
+  "created_at": "2026-12-03T02:09:57.916346+09:00"
+}
