@@ -1,0 +1,88 @@
+{
+  "kind": "news",
+  "date": "2026-12-05",
+  "set": 2,
+  "tag": "뉴스",
+  "title": "오늘의 부동산 뉴스 (2026.12.05)",
+  "date_label": "2026.12.05",
+  "news_items": [
+    {
+      "title": "분양가상한제 역대 최고가 찍은 아파트 어디?…평당 1억원 육박",
+      "link": "https://www.segye.com/newsView/20261204514502?OutUrl=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/022/0004180669?sid=101",
+      "press": "세계일보",
+      "published": "2026-12-05T11:22:00+09:00",
+      "date_label": "2026.12.05 11:22",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "추미애, 정부에 전월세 정책 보완 건의…경기도 전세 매물 33% 급감",
+      "link": "https://www.hankyung.com/article/202612040334h",
+      "naver_link": "https://n.news.naver.com/mnews/article/015/0005362078?sid=102",
+      "press": "한국경제",
+      "published": "2026-12-04T16:15:00+09:00",
+      "date_label": "2026.12.04 16:15",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "“같은 집 살려면 3억 더”…갱신권 다 쓴 성북구 세입자들 ‘악!’ [부...",
+      "link": "https://biz.heraldcorp.com/article/10959899?ref=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/016/0002732929?sid=101",
+      "press": "헤럴드경제",
+      "published": "2026-12-05T11:00:00+09:00",
+      "date_label": "2026.12.05 11:00",
+      "score": 3,
+      "tag": "정책"
+    },
+    {
+      "title": "“종부세 10배 올랐어요”…납세자들 고지서에 ‘깜짝’",
+      "link": "https://www.mk.co.kr/article/12226208",
+      "naver_link": "https://n.news.naver.com/mnews/article/024/0000110085?sid=102",
+      "press": "매일경제",
+      "published": "2026-12-04T15:29:00+09:00",
+      "date_label": "2026.12.04 15:29",
+      "score": 3,
+      "tag": "세금"
+    }
+  ],
+  "notes": [],
+  "ok": true,
+  "problems": [],
+  "cards": [
+    "cards/01.jpg",
+    "cards/02.jpg",
+    "cards/03.jpg",
+    "cards/04.jpg",
+    "cards/05.jpg"
+  ],
+  "styles": {
+    "1": [
+      "cards/01.jpg",
+      "cards/02.jpg",
+      "cards/03.jpg",
+      "cards/04.jpg",
+      "cards/05.jpg"
+    ],
+    "2": [
+      "cards-buto/01.jpg",
+      "cards-buto/02.jpg",
+      "cards-buto/03.jpg",
+      "cards-buto/04.jpg",
+      "cards-buto/05.jpg"
+    ]
+  },
+  "caption": "오늘의 부동산 뉴스 (2026.12.05)\n\n1. 분양가상한제 역대 최고가 찍은 아파트 어디?…평당 1억원 육박 — 세계일보\n   https://www.segye.com/newsView/20261204514502?OutUrl=naver\n2. 추미애, 정부에 전월세 정책 보완 건의…경기도 전세 매물 33% 급감 — 한국경제\n   https://www.hankyung.com/article/202612040334h\n3. “같은 집 살려면 3억 더”…갱신권 다 쓴 성북구 세입자들 ‘악!’ [부... — 헤럴드경제\n   https://biz.heraldcorp.com/article/10959899?ref=naver\n4. “종부세 10배 올랐어요”…납세자들 고지서에 ‘깜짝’ — 매일경제\n   https://www.mk.co.kr/article/12226208\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
+  "caption_problems": [],
+  "embargo": null,
+  "license": null,
+  "badge": "",
+  "source_urls": [
+    "https://www.segye.com/newsView/20261204514502?OutUrl=naver",
+    "https://www.hankyung.com/article/202612040334h",
+    "https://biz.heraldcorp.com/article/10959899?ref=naver",
+    "https://www.mk.co.kr/article/12226208"
+  ],
+  "created_at": "2026-12-05T12:15:34.717691+09:00"
+}
