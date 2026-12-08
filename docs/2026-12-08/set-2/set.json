@@ -1,0 +1,102 @@
+{
+  "kind": "news",
+  "date": "2026-12-08",
+  "set": 2,
+  "tag": "뉴스",
+  "title": "오늘의 부동산 뉴스 (2026.12.08)",
+  "date_label": "2026.12.08",
+  "news_items": [
+    {
+      "title": "부동산원, 올해 건물신축단가표 발간…모듈러주택 단가 첫 수록",
+      "link": "https://www.mk.co.kr/article/12228799",
+      "naver_link": "https://n.news.naver.com/mnews/article/009/0005774889?sid=101",
+      "press": "매일경제",
+      "published": "2026-12-08T14:00:00+09:00",
+      "date_label": "2026.12.08 14:00",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "홍천군, '강원형 공공임대주택' 입주자 모집",
+      "link": "https://www.yna.co.kr/view/AKR20261208097400062?input=1195m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016486381?sid=102",
+      "press": "연합뉴스",
+      "published": "2026-12-08T12:34:00+09:00",
+      "date_label": "2026.12.08 12:34",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "근생주택·방쪼개기 양성화에…서울 전세난 숨통 트일까",
+      "link": "https://biz.heraldcorp.com/article/10962412?ref=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/016/0002733999?sid=101",
+      "press": "헤럴드경제",
+      "published": "2026-12-08T11:31:00+09:00",
+      "date_label": "2026.12.08 11:31",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "동·호수 직접 선택…'엘리프 시흥 더프라임' 공급",
+      "link": "https://www.hankyung.com/article/202612086655O",
+      "naver_link": "https://n.news.naver.com/mnews/article/015/0005363308?sid=101",
+      "press": "한국경제",
+      "published": "2026-12-08T15:25:00+09:00",
+      "date_label": "2026.12.08 15:25",
+      "score": 3,
+      "tag": "정책"
+    },
+    {
+      "title": "과천주공5단지 재건축조합 분양대행 용역업체 선정 입찰공고",
+      "link": "https://www.arunews.com/news/articleView.html?idxno=70502",
+      "naver_link": "https://www.arunews.com/news/articleView.html?idxno=70502",
+      "press": "한국주택경제",
+      "published": "2026-12-08T14:34:00+09:00",
+      "date_label": "2026.12.08 14:34",
+      "score": 3,
+      "tag": "정책"
+    }
+  ],
+  "notes": [],
+  "ok": true,
+  "problems": [],
+  "cards": [
+    "cards/01.jpg",
+    "cards/02.jpg",
+    "cards/03.jpg",
+    "cards/04.jpg",
+    "cards/05.jpg",
+    "cards/06.jpg"
+  ],
+  "styles": {
+    "1": [
+      "cards/01.jpg",
+      "cards/02.jpg",
+      "cards/03.jpg",
+      "cards/04.jpg",
+      "cards/05.jpg",
+      "cards/06.jpg"
+    ],
+    "2": [
+      "cards-buto/01.jpg",
+      "cards-buto/02.jpg",
+      "cards-buto/03.jpg",
+      "cards-buto/04.jpg",
+      "cards-buto/05.jpg",
+      "cards-buto/06.jpg"
+    ]
+  },
+  "caption": "오늘의 부동산 뉴스 (2026.12.08)\n\n1. 부동산원, 올해 건물신축단가표 발간…모듈러주택 단가 첫 수록 — 매일경제\n   https://www.mk.co.kr/article/12228799\n2. 홍천군, '강원형 공공임대주택' 입주자 모집 — 연합뉴스\n   https://www.yna.co.kr/view/AKR20261208097400062?input=1195m\n3. 근생주택·방쪼개기 양성화에…서울 전세난 숨통 트일까 — 헤럴드경제\n   https://biz.heraldcorp.com/article/10962412?ref=naver\n4. 동·호수 직접 선택…'엘리프 시흥 더프라임' 공급 — 한국경제\n   https://www.hankyung.com/article/202612086655O\n5. 과천주공5단지 재건축조합 분양대행 용역업체 선정 입찰공고 — 한국주택경제\n   https://www.arunews.com/news/articleView.html?idxno=70502\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
+  "caption_problems": [],
+  "embargo": null,
+  "license": null,
+  "badge": "",
+  "source_urls": [
+    "https://www.mk.co.kr/article/12228799",
+    "https://www.yna.co.kr/view/AKR20261208097400062?input=1195m",
+    "https://biz.heraldcorp.com/article/10962412?ref=naver",
+    "https://www.hankyung.com/article/202612086655O",
+    "https://www.arunews.com/news/articleView.html?idxno=70502"
+  ],
+  "created_at": "2026-12-08T16:22:41.029148+09:00"
+}
