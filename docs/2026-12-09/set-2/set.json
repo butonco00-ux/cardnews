@@ -1,0 +1,102 @@
+{
+  "kind": "news",
+  "date": "2026-12-09",
+  "set": 2,
+  "tag": "뉴스",
+  "title": "오늘의 부동산 뉴스 (2026.12.09)",
+  "date_label": "2026.12.09",
+  "news_items": [
+    {
+      "title": "전세사기 피해 누적 4.3만건…LH, 피해주택 1.2만채 매입",
+      "link": "https://www.hankyung.com/article/202612098522i",
+      "naver_link": "https://n.news.naver.com/mnews/article/015/0005363725?sid=101",
+      "press": "한국경제",
+      "published": "2026-12-09T13:48:00+09:00",
+      "date_label": "2026.12.09 13:48",
+      "score": 9,
+      "tag": "정책"
+    },
+    {
+      "title": "[집테크] 다주택자 양도세, 2년의 카운트다운",
+      "link": "https://view.asiae.co.kr/article/2026120816000258097",
+      "naver_link": "https://n.news.naver.com/mnews/article/277/0005853973?sid=101",
+      "press": "아시아경제",
+      "published": "2026-12-09T10:34:00+09:00",
+      "date_label": "2026.12.09 10:34",
+      "score": 9,
+      "tag": "세금"
+    },
+    {
+      "title": "시흥사거리역 역세권 활성화사업, 주택 200세대 공급",
+      "link": "https://www.arunews.com/news/articleView.html?idxno=70523",
+      "naver_link": "https://www.arunews.com/news/articleView.html?idxno=70523",
+      "press": "한국주택경제",
+      "published": "2026-12-09T13:42:00+09:00",
+      "date_label": "2026.12.09 13:42",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "시흥·온수역 역세권에 2247가구 공급…규제 완화로 주택공급 확대 [부동...",
+      "link": "https://biz.heraldcorp.com/article/10963629?ref=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/016/0002734562?sid=101",
+      "press": "헤럴드경제",
+      "published": "2026-12-09T11:16:00+09:00",
+      "date_label": "2026.12.09 11:16",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "아산시, 미분양 주택 선제 관리…연초 대비 1.5%↑",
+      "link": "https://www.yna.co.kr/view/AKR20261209054800063?input=1195m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016488184?sid=101",
+      "press": "연합뉴스",
+      "published": "2026-12-09T10:05:00+09:00",
+      "date_label": "2026.12.09 10:05",
+      "score": 6,
+      "tag": "정책"
+    }
+  ],
+  "notes": [],
+  "ok": true,
+  "problems": [],
+  "cards": [
+    "cards/01.jpg",
+    "cards/02.jpg",
+    "cards/03.jpg",
+    "cards/04.jpg",
+    "cards/05.jpg",
+    "cards/06.jpg"
+  ],
+  "styles": {
+    "1": [
+      "cards/01.jpg",
+      "cards/02.jpg",
+      "cards/03.jpg",
+      "cards/04.jpg",
+      "cards/05.jpg",
+      "cards/06.jpg"
+    ],
+    "2": [
+      "cards-buto/01.jpg",
+      "cards-buto/02.jpg",
+      "cards-buto/03.jpg",
+      "cards-buto/04.jpg",
+      "cards-buto/05.jpg",
+      "cards-buto/06.jpg"
+    ]
+  },
+  "caption": "오늘의 부동산 뉴스 (2026.12.09)\n\n1. 전세사기 피해 누적 4.3만건…LH, 피해주택 1.2만채 매입 — 한국경제\n   https://www.hankyung.com/article/202612098522i\n2. [집테크] 다주택자 양도세, 2년의 카운트다운 — 아시아경제\n   https://view.asiae.co.kr/article/2026120816000258097\n3. 시흥사거리역 역세권 활성화사업, 주택 200세대 공급 — 한국주택경제\n   https://www.arunews.com/news/articleView.html?idxno=70523\n4. 시흥·온수역 역세권에 2247가구 공급…규제 완화로 주택공급 확대 [부동... — 헤럴드경제\n   https://biz.heraldcorp.com/article/10963629?ref=naver\n5. 아산시, 미분양 주택 선제 관리…연초 대비 1.5%↑ — 연합뉴스\n   https://www.yna.co.kr/view/AKR20261209054800063?input=1195m\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
+  "caption_problems": [],
+  "embargo": null,
+  "license": null,
+  "badge": "",
+  "source_urls": [
+    "https://www.hankyung.com/article/202612098522i",
+    "https://view.asiae.co.kr/article/2026120816000258097",
+    "https://www.arunews.com/news/articleView.html?idxno=70523",
+    "https://biz.heraldcorp.com/article/10963629?ref=naver",
+    "https://www.yna.co.kr/view/AKR20261209054800063?input=1195m"
+  ],
+  "created_at": "2026-12-09T15:18:57.915815+09:00"
+}
