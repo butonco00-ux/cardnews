@@ -1,0 +1,102 @@
+{
+  "kind": "news",
+  "date": "2026-12-10",
+  "set": 2,
+  "tag": "뉴스",
+  "title": "오늘의 부동산 뉴스 (2026.12.10)",
+  "date_label": "2026.12.10",
+  "news_items": [
+    {
+      "title": "LH 수도권 미분양 매입 … 내년 상반기 착공땐 분양가 100%로 사줘",
+      "link": "https://www.mk.co.kr/article/12231251",
+      "naver_link": "https://n.news.naver.com/mnews/article/009/0005776268?sid=101",
+      "press": "매일경제",
+      "published": "2026-12-10T17:37:00+09:00",
+      "date_label": "2026.12.10 17:37",
+      "score": 9,
+      "tag": "시장"
+    },
+    {
+      "title": "서현진 ‘26억 깡통주택’ 살다 전세사기 당해…2년만에 전세금 전액 돌...",
+      "link": "https://biz.heraldcorp.com/article/10965926?ref=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/016/0002735431?sid=101",
+      "press": "헤럴드경제",
+      "published": "2026-12-10T16:55:00+09:00",
+      "date_label": "2026.12.10 16:55",
+      "score": 9,
+      "tag": "정책"
+    },
+    {
+      "title": "[정부, 정비사업 통해 주택공급 속도내기] 재개발·재건축 가속페달… ...",
+      "link": "https://www.arunews.com/news/articleView.html?idxno=70606",
+      "naver_link": "https://www.arunews.com/news/articleView.html?idxno=70606",
+      "press": "한국주택경제",
+      "published": "2026-12-10T16:50:00+09:00",
+      "date_label": "2026.12.10 16:50",
+      "score": 15,
+      "tag": "정책"
+    },
+    {
+      "title": "37억 하던 아파트가 31억에 팔렸다…집주인들 '속앓이'",
+      "link": "https://www.hankyung.com/article/2026121026061",
+      "naver_link": "https://n.news.naver.com/mnews/article/015/0005364428?sid=101",
+      "press": "한국경제",
+      "published": "2026-12-10T18:20:00+09:00",
+      "date_label": "2026.12.10 18:20",
+      "score": 3,
+      "tag": "정책"
+    },
+    {
+      "title": "李 대통령 “급격한 부동산 침체는 경제 큰 충격… 상황별 대응을”",
+      "link": "https://www.segye.com/newsView/20261210516234?OutUrl=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/022/0004182171?sid=100",
+      "press": "세계일보",
+      "published": "2026-12-10T18:01:00+09:00",
+      "date_label": "2026.12.10 18:01",
+      "score": 3,
+      "tag": "정책"
+    }
+  ],
+  "notes": [],
+  "ok": true,
+  "problems": [],
+  "cards": [
+    "cards/01.jpg",
+    "cards/02.jpg",
+    "cards/03.jpg",
+    "cards/04.jpg",
+    "cards/05.jpg",
+    "cards/06.jpg"
+  ],
+  "styles": {
+    "1": [
+      "cards/01.jpg",
+      "cards/02.jpg",
+      "cards/03.jpg",
+      "cards/04.jpg",
+      "cards/05.jpg",
+      "cards/06.jpg"
+    ],
+    "2": [
+      "cards-buto/01.jpg",
+      "cards-buto/02.jpg",
+      "cards-buto/03.jpg",
+      "cards-buto/04.jpg",
+      "cards-buto/05.jpg",
+      "cards-buto/06.jpg"
+    ]
+  },
+  "caption": "오늘의 부동산 뉴스 (2026.12.10)\n\n1. LH 수도권 미분양 매입 … 내년 상반기 착공땐 분양가 100%로 사줘 — 매일경제\n   https://www.mk.co.kr/article/12231251\n2. 서현진 ‘26억 깡통주택’ 살다 전세사기 당해…2년만에 전세금 전액 돌... — 헤럴드경제\n   https://biz.heraldcorp.com/article/10965926?ref=naver\n3. [정부, 정비사업 통해 주택공급 속도내기] 재개발·재건축 가속페달… ... — 한국주택경제\n   https://www.arunews.com/news/articleView.html?idxno=70606\n4. 37억 하던 아파트가 31억에 팔렸다…집주인들 '속앓이' — 한국경제\n   https://www.hankyung.com/article/2026121026061\n5. 李 대통령 “급격한 부동산 침체는 경제 큰 충격… 상황별 대응을” — 세계일보\n   https://www.segye.com/newsView/20261210516234?OutUrl=naver\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
+  "caption_problems": [],
+  "embargo": null,
+  "license": null,
+  "badge": "",
+  "source_urls": [
+    "https://www.mk.co.kr/article/12231251",
+    "https://biz.heraldcorp.com/article/10965926?ref=naver",
+    "https://www.arunews.com/news/articleView.html?idxno=70606",
+    "https://www.hankyung.com/article/2026121026061",
+    "https://www.segye.com/newsView/20261210516234?OutUrl=naver"
+  ],
+  "created_at": "2026-12-10T19:05:31.874415+09:00"
+}
