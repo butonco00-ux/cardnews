@@ -1,0 +1,102 @@
+{
+  "kind": "news",
+  "date": "2026-12-11",
+  "set": 2,
+  "tag": "뉴스",
+  "title": "오늘의 부동산 뉴스 (2026.12.11)",
+  "date_label": "2026.12.11",
+  "news_items": [
+    {
+      "title": "우리은행, 17일부터 주담대·전세대출 금리 최대 0.36%p 인하",
+      "link": "https://www.yna.co.kr/view/AKR20261211129900002?input=1195m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016494463?sid=101",
+      "press": "연합뉴스",
+      "published": "2026-12-11T15:58:00+09:00",
+      "date_label": "2026.12.11 15:58",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "'비아파트' 매입 지원 청년미래보금자리론, 2년간 3.4만호 공급 효과",
+      "link": "https://view.asiae.co.kr/article/2026121015580673627",
+      "naver_link": "https://n.news.naver.com/mnews/article/277/0005854949?sid=101",
+      "press": "아시아경제",
+      "published": "2026-12-11T06:40:00+09:00",
+      "date_label": "2026.12.11 06:40",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "‘잠실 마지막 퍼즐 잡아라’ 현대건설, 잠실 장미 재건축 출사표",
+      "link": "https://biz.heraldcorp.com/article/10967201?ref=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/016/0002735985?sid=101",
+      "press": "헤럴드경제",
+      "published": "2026-12-11T18:04:00+09:00",
+      "date_label": "2026.12.11 18:04",
+      "score": 3,
+      "tag": "정책"
+    },
+    {
+      "title": "하안주공 시공사 속속 확정…新 주거벨트로",
+      "link": "https://www.hankyung.com/article/2026121149651",
+      "naver_link": "https://n.news.naver.com/mnews/article/015/0005364796?sid=101",
+      "press": "한국경제",
+      "published": "2026-12-11T17:18:00+09:00",
+      "date_label": "2026.12.11 17:18",
+      "score": 3,
+      "tag": "정책"
+    },
+    {
+      "title": "서울 아파트 매물 8만5000건 돌파…집값 하락세 이어지나",
+      "link": "https://www.mk.co.kr/article/12231964",
+      "naver_link": "https://n.news.naver.com/mnews/article/024/0000110240?sid=101",
+      "press": "매일경제",
+      "published": "2026-12-11T15:14:00+09:00",
+      "date_label": "2026.12.11 15:14",
+      "score": 3,
+      "tag": "정책"
+    }
+  ],
+  "notes": [],
+  "ok": true,
+  "problems": [],
+  "cards": [
+    "cards/01.jpg",
+    "cards/02.jpg",
+    "cards/03.jpg",
+    "cards/04.jpg",
+    "cards/05.jpg",
+    "cards/06.jpg"
+  ],
+  "styles": {
+    "1": [
+      "cards/01.jpg",
+      "cards/02.jpg",
+      "cards/03.jpg",
+      "cards/04.jpg",
+      "cards/05.jpg",
+      "cards/06.jpg"
+    ],
+    "2": [
+      "cards-buto/01.jpg",
+      "cards-buto/02.jpg",
+      "cards-buto/03.jpg",
+      "cards-buto/04.jpg",
+      "cards-buto/05.jpg",
+      "cards-buto/06.jpg"
+    ]
+  },
+  "caption": "오늘의 부동산 뉴스 (2026.12.11)\n\n1. 우리은행, 17일부터 주담대·전세대출 금리 최대 0.36%p 인하 — 연합뉴스\n   https://www.yna.co.kr/view/AKR20261211129900002?input=1195m\n2. '비아파트' 매입 지원 청년미래보금자리론, 2년간 3.4만호 공급 효과 — 아시아경제\n   https://view.asiae.co.kr/article/2026121015580673627\n3. ‘잠실 마지막 퍼즐 잡아라’ 현대건설, 잠실 장미 재건축 출사표 — 헤럴드경제\n   https://biz.heraldcorp.com/article/10967201?ref=naver\n4. 하안주공 시공사 속속 확정…新 주거벨트로 — 한국경제\n   https://www.hankyung.com/article/2026121149651\n5. 서울 아파트 매물 8만5000건 돌파…집값 하락세 이어지나 — 매일경제\n   https://www.mk.co.kr/article/12231964\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
+  "caption_problems": [],
+  "embargo": null,
+  "license": null,
+  "badge": "",
+  "source_urls": [
+    "https://www.yna.co.kr/view/AKR20261211129900002?input=1195m",
+    "https://view.asiae.co.kr/article/2026121015580673627",
+    "https://biz.heraldcorp.com/article/10967201?ref=naver",
+    "https://www.hankyung.com/article/2026121149651",
+    "https://www.mk.co.kr/article/12231964"
+  ],
+  "created_at": "2026-12-11T20:17:44.312799+09:00"
+}
