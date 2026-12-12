@@ -1,0 +1,102 @@
+{
+  "kind": "news",
+  "date": "2026-12-12",
+  "set": 2,
+  "tag": "뉴스",
+  "title": "오늘의 부동산 뉴스 (2026.12.12)",
+  "date_label": "2026.12.12",
+  "news_items": [
+    {
+      "title": "[줌in제주] 부동산 침체 직격탄 맞은 미분양 대형 아파트들 공매행",
+      "link": "https://www.yna.co.kr/view/AKR20261211096200056?input=1195m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016495114?sid=101",
+      "press": "연합뉴스",
+      "published": "2026-12-12T08:00:00+09:00",
+      "date_label": "2026.12.12 08:00",
+      "score": 9,
+      "tag": "정책"
+    },
+    {
+      "title": "김학홍 문경시장, 공공임대주택 사업현장 점검",
+      "link": "https://biz.heraldcorp.com/article/10967562?ref=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/016/0002736165?sid=102",
+      "press": "헤럴드경제",
+      "published": "2026-12-12T17:25:00+09:00",
+      "date_label": "2026.12.12 17:25",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "\"딸에게 아파트 물려주려 했는데\"…재건축 앞두고 무슨 일이",
+      "link": "https://www.hankyung.com/article/202612037131i",
+      "naver_link": "https://n.news.naver.com/mnews/article/015/0005364970?sid=101",
+      "press": "한국경제",
+      "published": "2026-12-12T11:01:00+09:00",
+      "date_label": "2026.12.12 11:01",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "1년 주거비만 4800만…강남 밖도 고가 월세 열풍",
+      "link": "https://www.mk.co.kr/article/12232001",
+      "naver_link": "https://n.news.naver.com/mnews/article/024/0000110263?sid=101",
+      "press": "매일경제",
+      "published": "2026-12-12T09:01:00+09:00",
+      "date_label": "2026.12.12 09:01",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "내주 '서초 롯데캐슬 아트팰리스' 등 전국 8개단지 1821가구 청약",
+      "link": "https://view.asiae.co.kr/article/2026121215495066202",
+      "naver_link": "https://n.news.naver.com/mnews/article/277/0005855492?sid=101",
+      "press": "아시아경제",
+      "published": "2026-12-12T15:49:00+09:00",
+      "date_label": "2026.12.12 15:49",
+      "score": 3,
+      "tag": "정책"
+    }
+  ],
+  "notes": [],
+  "ok": true,
+  "problems": [],
+  "cards": [
+    "cards/01.jpg",
+    "cards/02.jpg",
+    "cards/03.jpg",
+    "cards/04.jpg",
+    "cards/05.jpg",
+    "cards/06.jpg"
+  ],
+  "styles": {
+    "1": [
+      "cards/01.jpg",
+      "cards/02.jpg",
+      "cards/03.jpg",
+      "cards/04.jpg",
+      "cards/05.jpg",
+      "cards/06.jpg"
+    ],
+    "2": [
+      "cards-buto/01.jpg",
+      "cards-buto/02.jpg",
+      "cards-buto/03.jpg",
+      "cards-buto/04.jpg",
+      "cards-buto/05.jpg",
+      "cards-buto/06.jpg"
+    ]
+  },
+  "caption": "오늘의 부동산 뉴스 (2026.12.12)\n\n1. [줌in제주] 부동산 침체 직격탄 맞은 미분양 대형 아파트들 공매행 — 연합뉴스\n   https://www.yna.co.kr/view/AKR20261211096200056?input=1195m\n2. 김학홍 문경시장, 공공임대주택 사업현장 점검 — 헤럴드경제\n   https://biz.heraldcorp.com/article/10967562?ref=naver\n3. \"딸에게 아파트 물려주려 했는데\"…재건축 앞두고 무슨 일이 — 한국경제\n   https://www.hankyung.com/article/202612037131i\n4. 1년 주거비만 4800만…강남 밖도 고가 월세 열풍 — 매일경제\n   https://www.mk.co.kr/article/12232001\n5. 내주 '서초 롯데캐슬 아트팰리스' 등 전국 8개단지 1821가구 청약 — 아시아경제\n   https://view.asiae.co.kr/article/2026121215495066202\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
+  "caption_problems": [],
+  "embargo": null,
+  "license": null,
+  "badge": "",
+  "source_urls": [
+    "https://www.yna.co.kr/view/AKR20261211096200056?input=1195m",
+    "https://biz.heraldcorp.com/article/10967562?ref=naver",
+    "https://www.hankyung.com/article/202612037131i",
+    "https://www.mk.co.kr/article/12232001",
+    "https://view.asiae.co.kr/article/2026121215495066202"
+  ],
+  "created_at": "2026-12-12T20:39:35.544200+09:00"
+}
