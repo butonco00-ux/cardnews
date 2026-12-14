@@ -1,0 +1,102 @@
+{
+  "kind": "news",
+  "date": "2026-12-14",
+  "set": 2,
+  "tag": "뉴스",
+  "title": "오늘의 부동산 뉴스 (2026.12.14)",
+  "date_label": "2026.12.14",
+  "news_items": [
+    {
+      "title": "국힘 신동욱, '1세대 1주택자 종부세 면제법' 대표발의",
+      "link": "https://www.yna.co.kr/view/AKR20261214140700001?input=1195m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016498432?sid=100",
+      "press": "연합뉴스",
+      "published": "2026-12-14T17:08:00+09:00",
+      "date_label": "2026.12.14 17:08",
+      "score": 9,
+      "tag": "세금"
+    },
+    {
+      "title": "LH 사장 “대출 확대가 집값·주거비 자극…규제·공급 병행” [부동산...",
+      "link": "https://biz.heraldcorp.com/article/10968870?ref=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/016/0002736807?sid=101",
+      "press": "헤럴드경제",
+      "published": "2026-12-14T16:01:00+09:00",
+      "date_label": "2026.12.14 16:01",
+      "score": 9,
+      "tag": "정책"
+    },
+    {
+      "title": "\"집 사느니 단독주택 월세로\"…고금리에 웃는 美 임대업체",
+      "link": "https://www.hankyung.com/article/2026121478481",
+      "naver_link": "https://n.news.naver.com/mnews/article/015/0005365453?sid=101",
+      "press": "한국경제",
+      "published": "2026-12-14T15:35:00+09:00",
+      "date_label": "2026.12.14 15:35",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "경찰, ‘부동산 부정청약’ 1호 집중 수사과제 지정… 4개월간 총력전",
+      "link": "https://www.segye.com/newsView/20261214511770?OutUrl=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/022/0004182900?sid=102",
+      "press": "세계일보",
+      "published": "2026-12-14T15:16:00+09:00",
+      "date_label": "2026.12.14 15:16",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "한국이 ‘세금지옥’ 유럽 이겼다…재산세·상속세 비중 OECD 1위",
+      "link": "https://www.mk.co.kr/article/12233235",
+      "naver_link": "https://n.news.naver.com/mnews/article/009/0005777280?sid=101",
+      "press": "매일경제",
+      "published": "2026-12-14T06:15:00+09:00",
+      "date_label": "2026.12.14 06:15",
+      "score": 6,
+      "tag": "세금"
+    }
+  ],
+  "notes": [],
+  "ok": true,
+  "problems": [],
+  "cards": [
+    "cards/01.jpg",
+    "cards/02.jpg",
+    "cards/03.jpg",
+    "cards/04.jpg",
+    "cards/05.jpg",
+    "cards/06.jpg"
+  ],
+  "styles": {
+    "1": [
+      "cards/01.jpg",
+      "cards/02.jpg",
+      "cards/03.jpg",
+      "cards/04.jpg",
+      "cards/05.jpg",
+      "cards/06.jpg"
+    ],
+    "2": [
+      "cards-buto/01.jpg",
+      "cards-buto/02.jpg",
+      "cards-buto/03.jpg",
+      "cards-buto/04.jpg",
+      "cards-buto/05.jpg",
+      "cards-buto/06.jpg"
+    ]
+  },
+  "caption": "오늘의 부동산 뉴스 (2026.12.14)\n\n1. 국힘 신동욱, '1세대 1주택자 종부세 면제법' 대표발의 — 연합뉴스\n   https://www.yna.co.kr/view/AKR20261214140700001?input=1195m\n2. LH 사장 “대출 확대가 집값·주거비 자극…규제·공급 병행” [부동산... — 헤럴드경제\n   https://biz.heraldcorp.com/article/10968870?ref=naver\n3. \"집 사느니 단독주택 월세로\"…고금리에 웃는 美 임대업체 — 한국경제\n   https://www.hankyung.com/article/2026121478481\n4. 경찰, ‘부동산 부정청약’ 1호 집중 수사과제 지정… 4개월간 총력전 — 세계일보\n   https://www.segye.com/newsView/20261214511770?OutUrl=naver\n5. 한국이 ‘세금지옥’ 유럽 이겼다…재산세·상속세 비중 OECD 1위 — 매일경제\n   https://www.mk.co.kr/article/12233235\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
+  "caption_problems": [],
+  "embargo": null,
+  "license": null,
+  "badge": "",
+  "source_urls": [
+    "https://www.yna.co.kr/view/AKR20261214140700001?input=1195m",
+    "https://biz.heraldcorp.com/article/10968870?ref=naver",
+    "https://www.hankyung.com/article/2026121478481",
+    "https://www.segye.com/newsView/20261214511770?OutUrl=naver",
+    "https://www.mk.co.kr/article/12233235"
+  ],
+  "created_at": "2026-12-14T18:47:23.766548+09:00"
+}
