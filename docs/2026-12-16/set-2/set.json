@@ -1,0 +1,102 @@
+{
+  "kind": "news",
+  "date": "2026-12-16",
+  "set": 2,
+  "tag": "뉴스",
+  "title": "오늘의 부동산 뉴스 (2026.12.16)",
+  "date_label": "2026.12.16",
+  "news_items": [
+    {
+      "title": "공시가격 5년만에 최대 상승…초고가 단독주택 보유세 50% 가까이 뛴다",
+      "link": "https://www.hankyung.com/article/202612150614i",
+      "naver_link": "https://n.news.naver.com/mnews/article/015/0005365832?sid=101",
+      "press": "한국경제",
+      "published": "2026-12-15T11:01:00+09:00",
+      "date_label": "2026.12.15 11:01",
+      "score": 9,
+      "tag": "세금"
+    },
+    {
+      "title": "올해 도시·주택 심의 512건 … 서울시 정비사업 속도 빨라져",
+      "link": "https://www.mk.co.kr/article/12234895",
+      "naver_link": "https://n.news.naver.com/mnews/article/009/0005778295?sid=101",
+      "press": "매일경제",
+      "published": "2026-12-15T17:40:00+09:00",
+      "date_label": "2026.12.15 17:40",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "11월 기준 서울 민간아파트 분양가 평당 6천264만원",
+      "link": "https://www.yna.co.kr/view/AKR20261215170100003?input=1195m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016501005?sid=101",
+      "press": "연합뉴스",
+      "published": "2026-12-15T17:28:00+09:00",
+      "date_label": "2026.12.15 17:28",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "22대 국회 주택공급 법안 164건 중 107건 미반영",
+      "link": "https://www.arunews.com/news/articleView.html?idxno=70817",
+      "naver_link": "https://www.arunews.com/news/articleView.html?idxno=70817",
+      "press": "한국주택경제",
+      "published": "2026-12-15T16:22:00+09:00",
+      "date_label": "2026.12.15 16:22",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "공급 대책 쏟아내면 뭐하나…법안 65%, 국회 문턱 못넘었다 [부동산360]",
+      "link": "https://biz.heraldcorp.com/article/10970195?ref=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/016/0002737328?sid=101",
+      "press": "헤럴드경제",
+      "published": "2026-12-15T15:27:00+09:00",
+      "date_label": "2026.12.15 15:27",
+      "score": 6,
+      "tag": "정책"
+    }
+  ],
+  "notes": [],
+  "ok": true,
+  "problems": [],
+  "cards": [
+    "cards/01.jpg",
+    "cards/02.jpg",
+    "cards/03.jpg",
+    "cards/04.jpg",
+    "cards/05.jpg",
+    "cards/06.jpg"
+  ],
+  "styles": {
+    "1": [
+      "cards/01.jpg",
+      "cards/02.jpg",
+      "cards/03.jpg",
+      "cards/04.jpg",
+      "cards/05.jpg",
+      "cards/06.jpg"
+    ],
+    "2": [
+      "cards-buto/01.jpg",
+      "cards-buto/02.jpg",
+      "cards-buto/03.jpg",
+      "cards-buto/04.jpg",
+      "cards-buto/05.jpg",
+      "cards-buto/06.jpg"
+    ]
+  },
+  "caption": "오늘의 부동산 뉴스 (2026.12.16)\n\n1. 공시가격 5년만에 최대 상승…초고가 단독주택 보유세 50% 가까이 뛴다 — 한국경제\n   https://www.hankyung.com/article/202612150614i\n2. 올해 도시·주택 심의 512건 … 서울시 정비사업 속도 빨라져 — 매일경제\n   https://www.mk.co.kr/article/12234895\n3. 11월 기준 서울 민간아파트 분양가 평당 6천264만원 — 연합뉴스\n   https://www.yna.co.kr/view/AKR20261215170100003?input=1195m\n4. 22대 국회 주택공급 법안 164건 중 107건 미반영 — 한국주택경제\n   https://www.arunews.com/news/articleView.html?idxno=70817\n5. 공급 대책 쏟아내면 뭐하나…법안 65%, 국회 문턱 못넘었다 [부동산360] — 헤럴드경제\n   https://biz.heraldcorp.com/article/10970195?ref=naver\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
+  "caption_problems": [],
+  "embargo": null,
+  "license": null,
+  "badge": "",
+  "source_urls": [
+    "https://www.hankyung.com/article/202612150614i",
+    "https://www.mk.co.kr/article/12234895",
+    "https://www.yna.co.kr/view/AKR20261215170100003?input=1195m",
+    "https://www.arunews.com/news/articleView.html?idxno=70817",
+    "https://biz.heraldcorp.com/article/10970195?ref=naver"
+  ],
+  "created_at": "2026-12-16T00:52:49.087739+09:00"
+}
