@@ -7,52 +7,52 @@
   "date_label": "2026.12.16",
   "news_items": [
     {
-      "title": "공시가격 5년만에 최대 상승…초고가 단독주택 보유세 50% 가까이 뛴다",
-      "link": "https://www.hankyung.com/article/202612150614i",
-      "naver_link": "https://n.news.naver.com/mnews/article/015/0005365832?sid=101",
+      "title": "전통시장 정비사업, 주택공급 단비 될까",
+      "link": "https://www.hankyung.com/article/2026121645091",
+      "naver_link": "https://n.news.naver.com/mnews/article/015/0005366509?sid=101",
       "press": "한국경제",
-      "published": "2026-12-15T11:01:00+09:00",
-      "date_label": "2026.12.15 11:01",
+      "published": "2026-12-16T17:26:00+09:00",
+      "date_label": "2026.12.16 17:26",
+      "score": 9,
+      "tag": "정책"
+    },
+    {
+      "title": "15억 개포동 단독 보유세 339만원→352만원…종부세 줄어도 재산세 늘어",
+      "link": "https://view.asiae.co.kr/article/2026121611180086034",
+      "naver_link": "https://n.news.naver.com/mnews/article/277/0005857212?sid=101",
+      "press": "아시아경제",
+      "published": "2026-12-16T11:18:00+09:00",
+      "date_label": "2026.12.16 11:18",
       "score": 9,
       "tag": "세금"
     },
     {
-      "title": "올해 도시·주택 심의 512건 … 서울시 정비사업 속도 빨라져",
-      "link": "https://www.mk.co.kr/article/12234895",
-      "naver_link": "https://n.news.naver.com/mnews/article/009/0005778295?sid=101",
+      "title": "\"재초환에 착공못해\" 거리 나온 재건축조합",
+      "link": "https://www.mk.co.kr/article/12235793",
+      "naver_link": "https://n.news.naver.com/mnews/article/009/0005778808?sid=101",
       "press": "매일경제",
-      "published": "2026-12-15T17:40:00+09:00",
-      "date_label": "2026.12.15 17:40",
+      "published": "2026-12-16T17:13:00+09:00",
+      "date_label": "2026.12.16 17:13",
       "score": 6,
       "tag": "정책"
     },
     {
-      "title": "11월 기준 서울 민간아파트 분양가 평당 6천264만원",
-      "link": "https://www.yna.co.kr/view/AKR20261215170100003?input=1195m",
-      "naver_link": "https://n.news.naver.com/mnews/article/001/0016501005?sid=101",
-      "press": "연합뉴스",
-      "published": "2026-12-15T17:28:00+09:00",
-      "date_label": "2026.12.15 17:28",
-      "score": 6,
-      "tag": "정책"
-    },
-    {
-      "title": "22대 국회 주택공급 법안 164건 중 107건 미반영",
-      "link": "https://www.arunews.com/news/articleView.html?idxno=70817",
-      "naver_link": "https://www.arunews.com/news/articleView.html?idxno=70817",
-      "press": "한국주택경제",
-      "published": "2026-12-15T16:22:00+09:00",
-      "date_label": "2026.12.15 16:22",
-      "score": 6,
-      "tag": "정책"
-    },
-    {
-      "title": "공급 대책 쏟아내면 뭐하나…법안 65%, 국회 문턱 못넘었다 [부동산360]",
-      "link": "https://biz.heraldcorp.com/article/10970195?ref=naver",
-      "naver_link": "https://n.news.naver.com/mnews/article/016/0002737328?sid=101",
+      "title": "주택 착공 10년 새 85% 급감…“주택 수 제외 특례 확대, 대출 규제 풀어...",
+      "link": "https://biz.heraldcorp.com/article/10971675?ref=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/016/0002737956?sid=101",
       "press": "헤럴드경제",
-      "published": "2026-12-15T15:27:00+09:00",
-      "date_label": "2026.12.15 15:27",
+      "published": "2026-12-16T16:41:00+09:00",
+      "date_label": "2026.12.16 16:41",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "\"비아파트 공급 확대하려면 특례 상시화 등 제도적 지원 필요\"",
+      "link": "https://www.yna.co.kr/view/AKR20261216143000003?input=1195m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016503268?sid=101",
+      "press": "연합뉴스",
+      "published": "2026-12-16T15:52:00+09:00",
+      "date_label": "2026.12.16 15:52",
       "score": 6,
       "tag": "정책"
     }
@@ -86,17 +86,17 @@
       "cards-buto/06.jpg"
     ]
   },
-  "caption": "오늘의 부동산 뉴스 (2026.12.16)\n\n1. 공시가격 5년만에 최대 상승…초고가 단독주택 보유세 50% 가까이 뛴다 — 한국경제\n   https://www.hankyung.com/article/202612150614i\n2. 올해 도시·주택 심의 512건 … 서울시 정비사업 속도 빨라져 — 매일경제\n   https://www.mk.co.kr/article/12234895\n3. 11월 기준 서울 민간아파트 분양가 평당 6천264만원 — 연합뉴스\n   https://www.yna.co.kr/view/AKR20261215170100003?input=1195m\n4. 22대 국회 주택공급 법안 164건 중 107건 미반영 — 한국주택경제\n   https://www.arunews.com/news/articleView.html?idxno=70817\n5. 공급 대책 쏟아내면 뭐하나…법안 65%, 국회 문턱 못넘었다 [부동산360] — 헤럴드경제\n   https://biz.heraldcorp.com/article/10970195?ref=naver\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
+  "caption": "오늘의 부동산 뉴스 (2026.12.16)\n\n1. 전통시장 정비사업, 주택공급 단비 될까 — 한국경제\n   https://www.hankyung.com/article/2026121645091\n2. 15억 개포동 단독 보유세 339만원→352만원…종부세 줄어도 재산세 늘어 — 아시아경제\n   https://view.asiae.co.kr/article/2026121611180086034\n3. \"재초환에 착공못해\" 거리 나온 재건축조합 — 매일경제\n   https://www.mk.co.kr/article/12235793\n4. 주택 착공 10년 새 85% 급감…“주택 수 제외 특례 확대, 대출 규제 풀어... — 헤럴드경제\n   https://biz.heraldcorp.com/article/10971675?ref=naver\n5. \"비아파트 공급 확대하려면 특례 상시화 등 제도적 지원 필요\" — 연합뉴스\n   https://www.yna.co.kr/view/AKR20261216143000003?input=1195m\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
   "caption_problems": [],
   "embargo": null,
   "license": null,
   "badge": "",
   "source_urls": [
-    "https://www.hankyung.com/article/202612150614i",
-    "https://www.mk.co.kr/article/12234895",
-    "https://www.yna.co.kr/view/AKR20261215170100003?input=1195m",
-    "https://www.arunews.com/news/articleView.html?idxno=70817",
-    "https://biz.heraldcorp.com/article/10970195?ref=naver"
+    "https://www.hankyung.com/article/2026121645091",
+    "https://view.asiae.co.kr/article/2026121611180086034",
+    "https://www.mk.co.kr/article/12235793",
+    "https://biz.heraldcorp.com/article/10971675?ref=naver",
+    "https://www.yna.co.kr/view/AKR20261216143000003?input=1195m"
   ],
-  "created_at": "2026-12-16T00:52:49.087739+09:00"
+  "created_at": "2026-12-16T18:40:32.281596+09:00"
 }
