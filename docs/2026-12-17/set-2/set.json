@@ -1,0 +1,102 @@
+{
+  "kind": "news",
+  "date": "2026-12-17",
+  "set": 2,
+  "tag": "뉴스",
+  "title": "오늘의 부동산 뉴스 (2026.12.17)",
+  "date_label": "2026.12.17",
+  "news_items": [
+    {
+      "title": "15억 개포동 단독 보유세 339만원→352만원…종부세 줄어도 재산세 늘어",
+      "link": "https://view.asiae.co.kr/article/2026121611180086034",
+      "naver_link": "https://n.news.naver.com/mnews/article/277/0005857212?sid=101",
+      "press": "아시아경제",
+      "published": "2026-12-16T11:18:00+09:00",
+      "date_label": "2026.12.16 11:18",
+      "score": 9,
+      "tag": "세금"
+    },
+    {
+      "title": "개봉3 재건축조합 정비사업전문관리업자 선정 입찰공고",
+      "link": "https://www.arunews.com/news/articleView.html?idxno=70906",
+      "naver_link": "https://www.arunews.com/news/articleView.html?idxno=70906",
+      "press": "한국주택경제",
+      "published": "2026-12-17T10:56:00+09:00",
+      "date_label": "2026.12.17 10:56",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "'정부는 토지임대형 주택 공급하라'",
+      "link": "https://www.yna.co.kr/view/PYH20261217086400013?input=1196m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016504754?sid=101",
+      "press": "연합뉴스",
+      "published": "2026-12-17T10:54:00+09:00",
+      "date_label": "2026.12.17 10:54",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "“쌍문동에 35층 아파트 들어선다” 서울 동북권 1286가구 공급 추진 [부...",
+      "link": "https://biz.heraldcorp.com/article/10972159?ref=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/016/0002738207?sid=101",
+      "press": "헤럴드경제",
+      "published": "2026-12-17T10:00:00+09:00",
+      "date_label": "2026.12.17 10:00",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "\"내년 월세 오른다\" 10명 중 7명…이사 앞둔 64% \"주거비 안 늘려\"",
+      "link": "https://www.hankyung.com/article/2026121753296",
+      "naver_link": "https://n.news.naver.com/mnews/article/015/0005366717?sid=101",
+      "press": "한국경제",
+      "published": "2026-12-17T08:55:00+09:00",
+      "date_label": "2026.12.17 08:55",
+      "score": 6,
+      "tag": "정책"
+    }
+  ],
+  "notes": [],
+  "ok": true,
+  "problems": [],
+  "cards": [
+    "cards/01.jpg",
+    "cards/02.jpg",
+    "cards/03.jpg",
+    "cards/04.jpg",
+    "cards/05.jpg",
+    "cards/06.jpg"
+  ],
+  "styles": {
+    "1": [
+      "cards/01.jpg",
+      "cards/02.jpg",
+      "cards/03.jpg",
+      "cards/04.jpg",
+      "cards/05.jpg",
+      "cards/06.jpg"
+    ],
+    "2": [
+      "cards-buto/01.jpg",
+      "cards-buto/02.jpg",
+      "cards-buto/03.jpg",
+      "cards-buto/04.jpg",
+      "cards-buto/05.jpg",
+      "cards-buto/06.jpg"
+    ]
+  },
+  "caption": "오늘의 부동산 뉴스 (2026.12.17)\n\n1. 15억 개포동 단독 보유세 339만원→352만원…종부세 줄어도 재산세 늘어 — 아시아경제\n   https://view.asiae.co.kr/article/2026121611180086034\n2. 개봉3 재건축조합 정비사업전문관리업자 선정 입찰공고 — 한국주택경제\n   https://www.arunews.com/news/articleView.html?idxno=70906\n3. '정부는 토지임대형 주택 공급하라' — 연합뉴스\n   https://www.yna.co.kr/view/PYH20261217086400013?input=1196m\n4. “쌍문동에 35층 아파트 들어선다” 서울 동북권 1286가구 공급 추진 [부... — 헤럴드경제\n   https://biz.heraldcorp.com/article/10972159?ref=naver\n5. \"내년 월세 오른다\" 10명 중 7명…이사 앞둔 64% \"주거비 안 늘려\" — 한국경제\n   https://www.hankyung.com/article/2026121753296\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
+  "caption_problems": [],
+  "embargo": null,
+  "license": null,
+  "badge": "",
+  "source_urls": [
+    "https://view.asiae.co.kr/article/2026121611180086034",
+    "https://www.arunews.com/news/articleView.html?idxno=70906",
+    "https://www.yna.co.kr/view/PYH20261217086400013?input=1196m",
+    "https://biz.heraldcorp.com/article/10972159?ref=naver",
+    "https://www.hankyung.com/article/2026121753296"
+  ],
+  "created_at": "2026-12-17T11:00:08.493253+09:00"
+}
