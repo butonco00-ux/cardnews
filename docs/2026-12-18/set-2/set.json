@@ -1,0 +1,102 @@
+{
+  "kind": "news",
+  "date": "2026-12-18",
+  "set": 2,
+  "tag": "뉴스",
+  "title": "오늘의 부동산 뉴스 (2026.12.18)",
+  "date_label": "2026.12.18",
+  "news_items": [
+    {
+      "title": "충주 연수동 아파트 94.5%가 2016년 이전 준공...전용 84㎡ 243가구 공급",
+      "link": "https://magazine.hankyung.com/money/article/202612188039c",
+      "naver_link": "https://magazine.hankyung.com/money/article/202612188039c",
+      "press": "한국경제",
+      "published": "2026-12-18T09:22:00+09:00",
+      "date_label": "2026.12.18 09:22",
+      "score": 9,
+      "tag": "정책"
+    },
+    {
+      "title": "신촌에 49층·신이문역에 43층 아파트…서울 역세권 1676가구 공급 추진...",
+      "link": "https://biz.heraldcorp.com/article/10973679?ref=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/016/0002738790?sid=101",
+      "press": "헤럴드경제",
+      "published": "2026-12-18T10:04:00+09:00",
+      "date_label": "2026.12.18 10:04",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "GS건설, 방배13구역 재건축 공급계약 체결",
+      "link": "https://www.arunews.com/news/articleView.html?idxno=70955",
+      "naver_link": "https://www.arunews.com/news/articleView.html?idxno=70955",
+      "press": "한국주택경제",
+      "published": "2026-12-18T10:02:00+09:00",
+      "date_label": "2026.12.18 10:02",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "NH증권 \"엔알비, 모듈러 공공주택 발주 본격화로 수혜 기대\"",
+      "link": "https://www.yna.co.kr/view/AKR20261218027000008?input=1195m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016506803?sid=101",
+      "press": "연합뉴스",
+      "published": "2026-12-18T08:17:00+09:00",
+      "date_label": "2026.12.18 08:17",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "[경제 단신] 서울 매매가 3주째 하락 속 전세는 상승 외",
+      "link": "https://www.segye.com/newsView/20261217516309?OutUrl=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/022/0004183972?sid=101",
+      "press": "세계일보",
+      "published": "2026-12-18T05:02:00+09:00",
+      "date_label": "2026.12.18 05:02",
+      "score": 3,
+      "tag": "정책"
+    }
+  ],
+  "notes": [],
+  "ok": true,
+  "problems": [],
+  "cards": [
+    "cards/01.jpg",
+    "cards/02.jpg",
+    "cards/03.jpg",
+    "cards/04.jpg",
+    "cards/05.jpg",
+    "cards/06.jpg"
+  ],
+  "styles": {
+    "1": [
+      "cards/01.jpg",
+      "cards/02.jpg",
+      "cards/03.jpg",
+      "cards/04.jpg",
+      "cards/05.jpg",
+      "cards/06.jpg"
+    ],
+    "2": [
+      "cards-buto/01.jpg",
+      "cards-buto/02.jpg",
+      "cards-buto/03.jpg",
+      "cards-buto/04.jpg",
+      "cards-buto/05.jpg",
+      "cards-buto/06.jpg"
+    ]
+  },
+  "caption": "오늘의 부동산 뉴스 (2026.12.18)\n\n1. 충주 연수동 아파트 94.5%가 2016년 이전 준공...전용 84㎡ 243가구 공급 — 한국경제\n   https://magazine.hankyung.com/money/article/202612188039c\n2. 신촌에 49층·신이문역에 43층 아파트…서울 역세권 1676가구 공급 추진... — 헤럴드경제\n   https://biz.heraldcorp.com/article/10973679?ref=naver\n3. GS건설, 방배13구역 재건축 공급계약 체결 — 한국주택경제\n   https://www.arunews.com/news/articleView.html?idxno=70955\n4. NH증권 \"엔알비, 모듈러 공공주택 발주 본격화로 수혜 기대\" — 연합뉴스\n   https://www.yna.co.kr/view/AKR20261218027000008?input=1195m\n5. [경제 단신] 서울 매매가 3주째 하락 속 전세는 상승 외 — 세계일보\n   https://www.segye.com/newsView/20261217516309?OutUrl=naver\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
+  "caption_problems": [],
+  "embargo": null,
+  "license": null,
+  "badge": "",
+  "source_urls": [
+    "https://magazine.hankyung.com/money/article/202612188039c",
+    "https://biz.heraldcorp.com/article/10973679?ref=naver",
+    "https://www.arunews.com/news/articleView.html?idxno=70955",
+    "https://www.yna.co.kr/view/AKR20261218027000008?input=1195m",
+    "https://www.segye.com/newsView/20261217516309?OutUrl=naver"
+  ],
+  "created_at": "2026-12-18T10:06:56.264147+09:00"
+}
