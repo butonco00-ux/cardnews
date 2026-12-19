@@ -1,0 +1,102 @@
+{
+  "kind": "news",
+  "date": "2026-12-19",
+  "set": 2,
+  "tag": "뉴스",
+  "title": "오늘의 부동산 뉴스 (2026.12.19)",
+  "date_label": "2026.12.19",
+  "news_items": [
+    {
+      "title": "“6억 아파트 전세가 4.9억” 노도강·동탄서도 몰려온다는 서울 ‘이 동...",
+      "link": "https://biz.heraldcorp.com/article/10974323?ref=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/016/0002739193?sid=101",
+      "press": "헤럴드경제",
+      "published": "2026-12-19T09:01:00+09:00",
+      "date_label": "2026.12.19 09:01",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "전세금은 HUG가 맡고 집주인은 매달 약 143만원…‘전월세 안심신탁’ ...",
+      "link": "https://www.segye.com/newsView/20261218510519?OutUrl=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/022/0004184202?sid=101",
+      "press": "세계일보",
+      "published": "2026-12-19T06:02:00+09:00",
+      "date_label": "2026.12.19 06:02",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "주담대 보름 만에 1.4조 늘었다…아파트 중도금·잔금 ‘집단대출’ 몰...",
+      "link": "https://www.mk.co.kr/article/12237549",
+      "naver_link": "https://n.news.naver.com/mnews/article/009/0005779660?sid=101",
+      "press": "매일경제",
+      "published": "2026-12-18T10:08:00+09:00",
+      "date_label": "2026.12.18 10:08",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "전국 재건축 단지 뭉친다…소송·대관 '투트랙' 총력",
+      "link": "https://view.asiae.co.kr/article/2026121810081924830",
+      "naver_link": "https://n.news.naver.com/mnews/article/277/0005858549?sid=101",
+      "press": "아시아경제",
+      "published": "2026-12-19T08:00:00+09:00",
+      "date_label": "2026.12.19 08:00",
+      "score": 3,
+      "tag": "정책"
+    },
+    {
+      "title": "[부동산캘린더] 남한산성입구역 한신더휴 아르크엘 등 전국 3천900가구 ...",
+      "link": "https://www.yna.co.kr/view/AKR20261218152500003?input=1195m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016508526?sid=101",
+      "press": "연합뉴스",
+      "published": "2026-12-19T06:01:00+09:00",
+      "date_label": "2026.12.19 06:01",
+      "score": 3,
+      "tag": "정책"
+    }
+  ],
+  "notes": [],
+  "ok": true,
+  "problems": [],
+  "cards": [
+    "cards/01.jpg",
+    "cards/02.jpg",
+    "cards/03.jpg",
+    "cards/04.jpg",
+    "cards/05.jpg",
+    "cards/06.jpg"
+  ],
+  "styles": {
+    "1": [
+      "cards/01.jpg",
+      "cards/02.jpg",
+      "cards/03.jpg",
+      "cards/04.jpg",
+      "cards/05.jpg",
+      "cards/06.jpg"
+    ],
+    "2": [
+      "cards-buto/01.jpg",
+      "cards-buto/02.jpg",
+      "cards-buto/03.jpg",
+      "cards-buto/04.jpg",
+      "cards-buto/05.jpg",
+      "cards-buto/06.jpg"
+    ]
+  },
+  "caption": "오늘의 부동산 뉴스 (2026.12.19)\n\n1. “6억 아파트 전세가 4.9억” 노도강·동탄서도 몰려온다는 서울 ‘이 동... — 헤럴드경제\n   https://biz.heraldcorp.com/article/10974323?ref=naver\n2. 전세금은 HUG가 맡고 집주인은 매달 약 143만원…‘전월세 안심신탁’ ... — 세계일보\n   https://www.segye.com/newsView/20261218510519?OutUrl=naver\n3. 주담대 보름 만에 1.4조 늘었다…아파트 중도금·잔금 ‘집단대출’ 몰... — 매일경제\n   https://www.mk.co.kr/article/12237549\n4. 전국 재건축 단지 뭉친다…소송·대관 '투트랙' 총력 — 아시아경제\n   https://view.asiae.co.kr/article/2026121810081924830\n5. [부동산캘린더] 남한산성입구역 한신더휴 아르크엘 등 전국 3천900가구 ... — 연합뉴스\n   https://www.yna.co.kr/view/AKR20261218152500003?input=1195m\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
+  "caption_problems": [],
+  "embargo": null,
+  "license": null,
+  "badge": "",
+  "source_urls": [
+    "https://biz.heraldcorp.com/article/10974323?ref=naver",
+    "https://www.segye.com/newsView/20261218510519?OutUrl=naver",
+    "https://www.mk.co.kr/article/12237549",
+    "https://view.asiae.co.kr/article/2026121810081924830",
+    "https://www.yna.co.kr/view/AKR20261218152500003?input=1195m"
+  ],
+  "created_at": "2026-12-19T09:58:50.383226+09:00"
+}
