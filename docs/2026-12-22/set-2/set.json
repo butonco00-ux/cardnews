@@ -1,0 +1,102 @@
+{
+  "kind": "news",
+  "date": "2026-12-22",
+  "set": 2,
+  "tag": "뉴스",
+  "title": "오늘의 부동산 뉴스 (2026.12.22)",
+  "date_label": "2026.12.22",
+  "news_items": [
+    {
+      "title": "멈췄던 청년안심주택 재시동…건대입구역 인근 151가구 공급 [부동산360...",
+      "link": "https://biz.heraldcorp.com/article/10976695?ref=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/016/0002740262?sid=101",
+      "press": "헤럴드경제",
+      "published": "2026-12-22T11:16:00+09:00",
+      "date_label": "2026.12.22 11:16",
+      "score": 9,
+      "tag": "정책"
+    },
+    {
+      "title": "송파미성아파트 768세대로 재건축…신당10구역 1천388세대 공급도",
+      "link": "https://www.yna.co.kr/view/AKR20261221144100004?input=1195m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016513243?sid=102",
+      "press": "연합뉴스",
+      "published": "2026-12-22T10:00:00+09:00",
+      "date_label": "2026.12.22 10:00",
+      "score": 9,
+      "tag": "정책"
+    },
+    {
+      "title": "중화5구역, 최고 38층 아파트 1,720세대로 공공재개발",
+      "link": "https://www.arunews.com/news/articleView.html?idxno=71101",
+      "naver_link": "https://www.arunews.com/news/articleView.html?idxno=71101",
+      "press": "한국주택경제",
+      "published": "2026-12-22T10:54:00+09:00",
+      "date_label": "2026.12.22 10:54",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "월세 117만원까지 세액공제...내년 주거지원 문턱 확 낮춘다",
+      "link": "https://www.mk.co.kr/article/12240081",
+      "naver_link": "https://n.news.naver.com/mnews/article/009/0005781102?sid=101",
+      "press": "매일경제",
+      "published": "2026-12-22T10:39:00+09:00",
+      "date_label": "2026.12.22 10:39",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "[권대중의 이코노믹뷰] 내년 서울 아파트 시장 '매매 차별화, 전·월세 ...",
+      "link": "https://magazine.hankyung.com/business/article/202612163392b",
+      "naver_link": "https://n.news.naver.com/mnews/article/050/0000114768?sid=101",
+      "press": "한국경제",
+      "published": "2026-12-22T07:09:00+09:00",
+      "date_label": "2026.12.22 07:09",
+      "score": 6,
+      "tag": "정책"
+    }
+  ],
+  "notes": [],
+  "ok": true,
+  "problems": [],
+  "cards": [
+    "cards/01.jpg",
+    "cards/02.jpg",
+    "cards/03.jpg",
+    "cards/04.jpg",
+    "cards/05.jpg",
+    "cards/06.jpg"
+  ],
+  "styles": {
+    "1": [
+      "cards/01.jpg",
+      "cards/02.jpg",
+      "cards/03.jpg",
+      "cards/04.jpg",
+      "cards/05.jpg",
+      "cards/06.jpg"
+    ],
+    "2": [
+      "cards-buto/01.jpg",
+      "cards-buto/02.jpg",
+      "cards-buto/03.jpg",
+      "cards-buto/04.jpg",
+      "cards-buto/05.jpg",
+      "cards-buto/06.jpg"
+    ]
+  },
+  "caption": "오늘의 부동산 뉴스 (2026.12.22)\n\n1. 멈췄던 청년안심주택 재시동…건대입구역 인근 151가구 공급 [부동산360... — 헤럴드경제\n   https://biz.heraldcorp.com/article/10976695?ref=naver\n2. 송파미성아파트 768세대로 재건축…신당10구역 1천388세대 공급도 — 연합뉴스\n   https://www.yna.co.kr/view/AKR20261221144100004?input=1195m\n3. 중화5구역, 최고 38층 아파트 1,720세대로 공공재개발 — 한국주택경제\n   https://www.arunews.com/news/articleView.html?idxno=71101\n4. 월세 117만원까지 세액공제...내년 주거지원 문턱 확 낮춘다 — 매일경제\n   https://www.mk.co.kr/article/12240081\n5. [권대중의 이코노믹뷰] 내년 서울 아파트 시장 '매매 차별화, 전·월세 ... — 한국경제\n   https://magazine.hankyung.com/business/article/202612163392b\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
+  "caption_problems": [],
+  "embargo": null,
+  "license": null,
+  "badge": "",
+  "source_urls": [
+    "https://biz.heraldcorp.com/article/10976695?ref=naver",
+    "https://www.yna.co.kr/view/AKR20261221144100004?input=1195m",
+    "https://www.arunews.com/news/articleView.html?idxno=71101",
+    "https://www.mk.co.kr/article/12240081",
+    "https://magazine.hankyung.com/business/article/202612163392b"
+  ],
+  "created_at": "2026-12-22T11:58:09.056302+09:00"
+}
