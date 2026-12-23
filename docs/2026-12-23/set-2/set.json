@@ -1,0 +1,102 @@
+{
+  "kind": "news",
+  "date": "2026-12-23",
+  "set": 2,
+  "tag": "뉴스",
+  "title": "오늘의 부동산 뉴스 (2026.12.23)",
+  "date_label": "2026.12.23",
+  "news_items": [
+    {
+      "title": "정부 “2030년까지 공적주택 119만가구 공급·만 39세까지 전월세 대출 ...",
+      "link": "https://www.segye.com/newsView/20261222511517?OutUrl=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/022/0004184991?sid=101",
+      "press": "세계일보",
+      "published": "2026-12-22T14:41:00+09:00",
+      "date_label": "2026.12.22 14:41",
+      "score": 9,
+      "tag": "정책"
+    },
+    {
+      "title": "[속보] 정부 \"공공기관 지방이전 주택특별공급 검토 안 해\"",
+      "link": "https://www.hankyung.com/article/2026122373797",
+      "naver_link": "https://n.news.naver.com/mnews/article/015/0005368858?sid=102",
+      "press": "한국경제",
+      "published": "2026-12-23T10:38:00+09:00",
+      "date_label": "2026.12.23 10:38",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "재개발·재건축 청산연금 꼼수 막는다",
+      "link": "https://www.arunews.com/news/articleView.html?idxno=71135",
+      "naver_link": "https://www.arunews.com/news/articleView.html?idxno=71135",
+      "press": "한국주택경제",
+      "published": "2026-12-23T10:20:00+09:00",
+      "date_label": "2026.12.23 10:20",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "공실 임대 5.7만가구 푼다지만, 서울은 단 2%…주거권 보장 4대 쟁점 [부...",
+      "link": "https://biz.heraldcorp.com/article/10978032?ref=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/016/0002740694?sid=101",
+      "press": "헤럴드경제",
+      "published": "2026-12-23T09:35:00+09:00",
+      "date_label": "2026.12.23 09:35",
+      "score": 3,
+      "tag": "정책"
+    },
+    {
+      "title": "고위공직자 재산 보니…'50억' 이상은 모두 강남·서초에 아파트",
+      "link": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5237820",
+      "naver_link": "https://n.news.naver.com/mnews/article/057/0001983844?sid=100",
+      "press": "매일경제",
+      "published": "2026-12-23T07:46:00+09:00",
+      "date_label": "2026.12.23 07:46",
+      "score": 3,
+      "tag": "정책"
+    }
+  ],
+  "notes": [],
+  "ok": true,
+  "problems": [],
+  "cards": [
+    "cards/01.jpg",
+    "cards/02.jpg",
+    "cards/03.jpg",
+    "cards/04.jpg",
+    "cards/05.jpg",
+    "cards/06.jpg"
+  ],
+  "styles": {
+    "1": [
+      "cards/01.jpg",
+      "cards/02.jpg",
+      "cards/03.jpg",
+      "cards/04.jpg",
+      "cards/05.jpg",
+      "cards/06.jpg"
+    ],
+    "2": [
+      "cards-buto/01.jpg",
+      "cards-buto/02.jpg",
+      "cards-buto/03.jpg",
+      "cards-buto/04.jpg",
+      "cards-buto/05.jpg",
+      "cards-buto/06.jpg"
+    ]
+  },
+  "caption": "오늘의 부동산 뉴스 (2026.12.23)\n\n1. 정부 “2030년까지 공적주택 119만가구 공급·만 39세까지 전월세 대출 ... — 세계일보\n   https://www.segye.com/newsView/20261222511517?OutUrl=naver\n2. [속보] 정부 \"공공기관 지방이전 주택특별공급 검토 안 해\" — 한국경제\n   https://www.hankyung.com/article/2026122373797\n3. 재개발·재건축 청산연금 꼼수 막는다 — 한국주택경제\n   https://www.arunews.com/news/articleView.html?idxno=71135\n4. 공실 임대 5.7만가구 푼다지만, 서울은 단 2%…주거권 보장 4대 쟁점 [부... — 헤럴드경제\n   https://biz.heraldcorp.com/article/10978032?ref=naver\n5. 고위공직자 재산 보니…'50억' 이상은 모두 강남·서초에 아파트 — 매일경제\n   http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5237820\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
+  "caption_problems": [],
+  "embargo": null,
+  "license": null,
+  "badge": "",
+  "source_urls": [
+    "https://www.segye.com/newsView/20261222511517?OutUrl=naver",
+    "https://www.hankyung.com/article/2026122373797",
+    "https://www.arunews.com/news/articleView.html?idxno=71135",
+    "https://biz.heraldcorp.com/article/10978032?ref=naver",
+    "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00006&news_seq_no=5237820"
+  ],
+  "created_at": "2026-12-23T10:54:32.153349+09:00"
+}
