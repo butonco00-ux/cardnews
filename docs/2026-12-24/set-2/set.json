@@ -1,0 +1,102 @@
+{
+  "kind": "news",
+  "date": "2026-12-24",
+  "set": 2,
+  "tag": "뉴스",
+  "title": "오늘의 부동산 뉴스 (2026.12.24)",
+  "date_label": "2026.12.24",
+  "news_items": [
+    {
+      "title": "경남도, 투명한 재개발·재건축 '도시정비사업 표준정관' 제정",
+      "link": "https://www.yna.co.kr/view/AKR20261224054100052?input=1195m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016518565?sid=101",
+      "press": "연합뉴스",
+      "published": "2026-12-24T10:17:00+09:00",
+      "date_label": "2026.12.24 10:17",
+      "score": 9,
+      "tag": "정책"
+    },
+    {
+      "title": "지방 가는 직원에 특공 없이 임대주택 공급",
+      "link": "https://www.hankyung.com/article/2026122388511",
+      "naver_link": "https://n.news.naver.com/mnews/article/015/0005369110?sid=101",
+      "press": "한국경제",
+      "published": "2026-12-23T17:52:00+09:00",
+      "date_label": "2026.12.23 17:52",
+      "score": 9,
+      "tag": "정책"
+    },
+    {
+      "title": "'실거주 불가능' 리모델링 재산세 비과세 건의안 채택",
+      "link": "https://www.arunews.com/news/articleView.html?idxno=71197",
+      "naver_link": "https://www.arunews.com/news/articleView.html?idxno=71197",
+      "press": "한국주택경제",
+      "published": "2026-12-24T10:26:00+09:00",
+      "date_label": "2026.12.24 10:26",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "국토차관 \"이전기관 아파트 특공, 현재도 가능…주거비 부담↓\"",
+      "link": "https://view.asiae.co.kr/article/2026122409384372448",
+      "naver_link": "https://n.news.naver.com/mnews/article/277/0005860632?sid=101",
+      "press": "아시아경제",
+      "published": "2026-12-24T09:38:00+09:00",
+      "date_label": "2026.12.24 09:38",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "부천 중동 1기 신도시 특별정비계획안 심의 통과",
+      "link": "https://biz.heraldcorp.com/article/10979460?ref=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/016/0002741322?sid=100",
+      "press": "헤럴드경제",
+      "published": "2026-12-24T10:28:00+09:00",
+      "date_label": "2026.12.24 10:28",
+      "score": 3,
+      "tag": "정책"
+    }
+  ],
+  "notes": [],
+  "ok": true,
+  "problems": [],
+  "cards": [
+    "cards/01.jpg",
+    "cards/02.jpg",
+    "cards/03.jpg",
+    "cards/04.jpg",
+    "cards/05.jpg",
+    "cards/06.jpg"
+  ],
+  "styles": {
+    "1": [
+      "cards/01.jpg",
+      "cards/02.jpg",
+      "cards/03.jpg",
+      "cards/04.jpg",
+      "cards/05.jpg",
+      "cards/06.jpg"
+    ],
+    "2": [
+      "cards-buto/01.jpg",
+      "cards-buto/02.jpg",
+      "cards-buto/03.jpg",
+      "cards-buto/04.jpg",
+      "cards-buto/05.jpg",
+      "cards-buto/06.jpg"
+    ]
+  },
+  "caption": "오늘의 부동산 뉴스 (2026.12.24)\n\n1. 경남도, 투명한 재개발·재건축 '도시정비사업 표준정관' 제정 — 연합뉴스\n   https://www.yna.co.kr/view/AKR20261224054100052?input=1195m\n2. 지방 가는 직원에 특공 없이 임대주택 공급 — 한국경제\n   https://www.hankyung.com/article/2026122388511\n3. '실거주 불가능' 리모델링 재산세 비과세 건의안 채택 — 한국주택경제\n   https://www.arunews.com/news/articleView.html?idxno=71197\n4. 국토차관 \"이전기관 아파트 특공, 현재도 가능…주거비 부담↓\" — 아시아경제\n   https://view.asiae.co.kr/article/2026122409384372448\n5. 부천 중동 1기 신도시 특별정비계획안 심의 통과 — 헤럴드경제\n   https://biz.heraldcorp.com/article/10979460?ref=naver\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
+  "caption_problems": [],
+  "embargo": null,
+  "license": null,
+  "badge": "",
+  "source_urls": [
+    "https://www.yna.co.kr/view/AKR20261224054100052?input=1195m",
+    "https://www.hankyung.com/article/2026122388511",
+    "https://www.arunews.com/news/articleView.html?idxno=71197",
+    "https://view.asiae.co.kr/article/2026122409384372448",
+    "https://biz.heraldcorp.com/article/10979460?ref=naver"
+  ],
+  "created_at": "2026-12-24T11:06:57.622776+09:00"
+}
