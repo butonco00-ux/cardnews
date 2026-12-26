@@ -1,0 +1,102 @@
+{
+  "kind": "news",
+  "date": "2026-12-26",
+  "set": 2,
+  "tag": "뉴스",
+  "title": "오늘의 부동산 뉴스 (2026.12.26)",
+  "date_label": "2026.12.26",
+  "news_items": [
+    {
+      "title": "의령군, 농촌유학 임대주택 '동천재' 입주 모집…월세 25만원",
+      "link": "https://www.yna.co.kr/view/AKR20261224115800052?input=1195m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016520742?sid=102",
+      "press": "연합뉴스",
+      "published": "2026-12-26T08:13:00+09:00",
+      "date_label": "2026.12.26 08:13",
+      "score": 9,
+      "tag": "정책"
+    },
+    {
+      "title": "'아파트 불가' 일원동 단독주택지, 최고 26층 1031가구 들어선다",
+      "link": "https://www.hankyung.com/article/2026122522651",
+      "naver_link": "https://n.news.naver.com/mnews/article/015/0005369776?sid=101",
+      "press": "한국경제",
+      "published": "2026-12-25T17:03:00+09:00",
+      "date_label": "2026.12.25 17:03",
+      "score": 9,
+      "tag": "정책"
+    },
+    {
+      "title": "건설업계 CEO 10명 중 7명 “내년 부동산 시장 침체”…그래도 서울 집값...",
+      "link": "https://biz.heraldcorp.com/article/10980076?ref=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/016/0002741737?sid=101",
+      "press": "헤럴드경제",
+      "published": "2026-12-26T07:01:00+09:00",
+      "date_label": "2026.12.26 07:01",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "월급 200만원 간호사의 ‘27억’…아파트 2채 두고 월세 25만원 원룸 신...",
+      "link": "https://www.segye.com/newsView/20261226500473?OutUrl=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/022/0004185928?sid=101",
+      "press": "세계일보",
+      "published": "2026-12-26T05:02:00+09:00",
+      "date_label": "2026.12.26 05:02",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "강남 일원동·마포 성산동 저층주거지에 총 1587세대 공급",
+      "link": "https://view.asiae.co.kr/article/2026122507380501858",
+      "naver_link": "https://n.news.naver.com/mnews/article/277/0005861013?sid=101",
+      "press": "아시아경제",
+      "published": "2026-12-25T11:15:00+09:00",
+      "date_label": "2026.12.25 11:15",
+      "score": 6,
+      "tag": "정책"
+    }
+  ],
+  "notes": [],
+  "ok": true,
+  "problems": [],
+  "cards": [
+    "cards/01.jpg",
+    "cards/02.jpg",
+    "cards/03.jpg",
+    "cards/04.jpg",
+    "cards/05.jpg",
+    "cards/06.jpg"
+  ],
+  "styles": {
+    "1": [
+      "cards/01.jpg",
+      "cards/02.jpg",
+      "cards/03.jpg",
+      "cards/04.jpg",
+      "cards/05.jpg",
+      "cards/06.jpg"
+    ],
+    "2": [
+      "cards-buto/01.jpg",
+      "cards-buto/02.jpg",
+      "cards-buto/03.jpg",
+      "cards-buto/04.jpg",
+      "cards-buto/05.jpg",
+      "cards-buto/06.jpg"
+    ]
+  },
+  "caption": "오늘의 부동산 뉴스 (2026.12.26)\n\n1. 의령군, 농촌유학 임대주택 '동천재' 입주 모집…월세 25만원 — 연합뉴스\n   https://www.yna.co.kr/view/AKR20261224115800052?input=1195m\n2. '아파트 불가' 일원동 단독주택지, 최고 26층 1031가구 들어선다 — 한국경제\n   https://www.hankyung.com/article/2026122522651\n3. 건설업계 CEO 10명 중 7명 “내년 부동산 시장 침체”…그래도 서울 집값... — 헤럴드경제\n   https://biz.heraldcorp.com/article/10980076?ref=naver\n4. 월급 200만원 간호사의 ‘27억’…아파트 2채 두고 월세 25만원 원룸 신... — 세계일보\n   https://www.segye.com/newsView/20261226500473?OutUrl=naver\n5. 강남 일원동·마포 성산동 저층주거지에 총 1587세대 공급 — 아시아경제\n   https://view.asiae.co.kr/article/2026122507380501858\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
+  "caption_problems": [],
+  "embargo": null,
+  "license": null,
+  "badge": "",
+  "source_urls": [
+    "https://www.yna.co.kr/view/AKR20261224115800052?input=1195m",
+    "https://www.hankyung.com/article/2026122522651",
+    "https://biz.heraldcorp.com/article/10980076?ref=naver",
+    "https://www.segye.com/newsView/20261226500473?OutUrl=naver",
+    "https://view.asiae.co.kr/article/2026122507380501858"
+  ],
+  "created_at": "2026-12-26T10:57:48.129174+09:00"
+}
