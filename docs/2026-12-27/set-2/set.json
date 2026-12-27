@@ -1,0 +1,102 @@
+{
+  "kind": "news",
+  "date": "2026-12-27",
+  "set": 2,
+  "tag": "뉴스",
+  "title": "오늘의 부동산 뉴스 (2026.12.27)",
+  "date_label": "2026.12.27",
+  "news_items": [
+    {
+      "title": "인천 주택 매매가 다시 하락…전월세는 상승세",
+      "link": "https://www.yna.co.kr/view/AKR20261227010600065?input=1195m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016521388?sid=102",
+      "press": "연합뉴스",
+      "published": "2026-12-27T08:30:00+09:00",
+      "date_label": "2026.12.27 08:30",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "‘제일 두려운 건 미분양, 믿을 건 재건축’…건설 CEO 41%가 꼽은 돌파...",
+      "link": "https://biz.heraldcorp.com/article/10980069?ref=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/016/0002741859?sid=101",
+      "press": "헤럴드경제",
+      "published": "2026-12-27T07:01:00+09:00",
+      "date_label": "2026.12.27 07:01",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "“지금 팔면 양도세 2억, 2년 뒤엔 7억”…분당 2주택자, 딸 증여 vs 강남...",
+      "link": "https://www.segye.com/newsView/20261222515192?OutUrl=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/022/0004186028?sid=101",
+      "press": "세계일보",
+      "published": "2026-12-26T18:30:00+09:00",
+      "date_label": "2026.12.26 18:30",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "새해 단독주택 공시가 2.83% 오른다…5년 만에 최대폭 [김경민의 부동산...",
+      "link": "https://www.mk.co.kr/article/12242234",
+      "naver_link": "https://n.news.naver.com/mnews/article/024/0000110612?sid=101",
+      "press": "매일경제",
+      "published": "2026-12-26T17:01:00+09:00",
+      "date_label": "2026.12.26 17:01",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "공공기관 이전, 지방 부동산 살릴까…\"아직은 관망, 전세만 올라\"",
+      "link": "https://view.asiae.co.kr/article/2026122416323249527",
+      "naver_link": "https://n.news.naver.com/mnews/article/277/0005861097?sid=101",
+      "press": "아시아경제",
+      "published": "2026-12-26T11:30:00+09:00",
+      "date_label": "2026.12.26 11:30",
+      "score": 6,
+      "tag": "정책"
+    }
+  ],
+  "notes": [],
+  "ok": true,
+  "problems": [],
+  "cards": [
+    "cards/01.jpg",
+    "cards/02.jpg",
+    "cards/03.jpg",
+    "cards/04.jpg",
+    "cards/05.jpg",
+    "cards/06.jpg"
+  ],
+  "styles": {
+    "1": [
+      "cards/01.jpg",
+      "cards/02.jpg",
+      "cards/03.jpg",
+      "cards/04.jpg",
+      "cards/05.jpg",
+      "cards/06.jpg"
+    ],
+    "2": [
+      "cards-buto/01.jpg",
+      "cards-buto/02.jpg",
+      "cards-buto/03.jpg",
+      "cards-buto/04.jpg",
+      "cards-buto/05.jpg",
+      "cards-buto/06.jpg"
+    ]
+  },
+  "caption": "오늘의 부동산 뉴스 (2026.12.27)\n\n1. 인천 주택 매매가 다시 하락…전월세는 상승세 — 연합뉴스\n   https://www.yna.co.kr/view/AKR20261227010600065?input=1195m\n2. ‘제일 두려운 건 미분양, 믿을 건 재건축’…건설 CEO 41%가 꼽은 돌파... — 헤럴드경제\n   https://biz.heraldcorp.com/article/10980069?ref=naver\n3. “지금 팔면 양도세 2억, 2년 뒤엔 7억”…분당 2주택자, 딸 증여 vs 강남... — 세계일보\n   https://www.segye.com/newsView/20261222515192?OutUrl=naver\n4. 새해 단독주택 공시가 2.83% 오른다…5년 만에 최대폭 [김경민의 부동산... — 매일경제\n   https://www.mk.co.kr/article/12242234\n5. 공공기관 이전, 지방 부동산 살릴까…\"아직은 관망, 전세만 올라\" — 아시아경제\n   https://view.asiae.co.kr/article/2026122416323249527\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
+  "caption_problems": [],
+  "embargo": null,
+  "license": null,
+  "badge": "",
+  "source_urls": [
+    "https://www.yna.co.kr/view/AKR20261227010600065?input=1195m",
+    "https://biz.heraldcorp.com/article/10980069?ref=naver",
+    "https://www.segye.com/newsView/20261222515192?OutUrl=naver",
+    "https://www.mk.co.kr/article/12242234",
+    "https://view.asiae.co.kr/article/2026122416323249527"
+  ],
+  "created_at": "2026-12-27T10:08:06.820974+09:00"
+}
