@@ -1,0 +1,78 @@
+{
+  "date": "2026-12-30",
+  "releases": [
+    {
+      "title": "정비사업 조합 위법행위 특별현장점검 결과",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795810",
+      "dept": "국토교통부",
+      "list_date": "2026-12-29",
+      "date_label": "2026.12.29",
+      "subtitles": [
+        "15개 사업장에서 위법행위 244건 적발, 총회 의결 없는 계약 등 38건 수사의뢰 예정",
+        "공사비 검증 강화 및 조합 운영 투명성 제고를 위한 후속조치 추진"
+      ],
+      "lead": "국토교통부(장관 홍지선)는 정비사업 과정에서 공사비 산정‧증액의 적정성과 투명성을 확보하고 조합원의 피해를 예방하기 위해 실시한 관계기관(국토부-지방정부-한국부동산원) 합동 특별현장점검 결과를 발표하였다.",
+      "license_usable": true,
+      "license_label": "공공누리 제1유형(텍스트에 한함)",
+      "embargo": {
+        "available_at": "2026-12-29T14:00:00+09:00",
+        "raw": "2026. 12. 29.(화) 14:00 이후(12. 30.(수) 조간)",
+        "rule": "적힌 시각",
+        "certain": true
+      }
+    },
+    {
+      "title": "아파트와 빌라 사이, 새로운 도심주택 대안 찾는다 저층주거지 대안개발을 위한 토론회 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795684",
+      "dept": "국토교통부",
+      "list_date": "2026-12-29",
+      "date_label": "2026.12.29",
+      "subtitles": [
+        "국가건축정책위원회, 중간주택의 유형으로 ‘도심블록형 기본주택’ 논의"
+      ],
+      "lead": "대단지 아파트와 다세대·다가구 주택 사이의 ‘중간’ 규모 도심주택을 새로운 중층ㆍ중밀주택 유형으로 모색하는 공론의 장이 열린다.",
+      "license_usable": true,
+      "license_label": "공공누리 제1유형(텍스트에 한함)",
+      "embargo": {
+        "available_at": "2026-12-29T06:00:00+09:00",
+        "raw": "2026. 12. 29.(화) 06:00 이후(12. 29.(화) 석간)",
+        "rule": "적힌 시각",
+        "certain": true
+      }
+    },
+    {
+      "title": "2026년, 국민성장펀드는 총 34.7조원의 자금을 첨단전략산업에 공급하였습니다.",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795708",
+      "dept": "금융위원회",
+      "list_date": "2026-12-29",
+      "date_label": "2026.12.29",
+      "subtitles": [],
+      "lead": "국민성장펀드는 금년 중 개별사업 47건(24.7조원) 승인과 간접투자펀드 10조원 결성으로 총 34.7조원 지원을 결정 → 연간목표(30조원) 초과달성",
+      "license_usable": true,
+      "license_label": "공공누리 제1유형(텍스트에 한함)",
+      "embargo": {
+        "available_at": "2026-12-29T12:00:00+09:00",
+        "raw": "2026.12.29 석간배포2026.12.28. (18:00)",
+        "rule": "석간 → 그날 12:00",
+        "certain": true
+      }
+    },
+    {
+      "title": "부동산 프로젝트 금융(PF) 상황 점검회의 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795797",
+      "dept": "금융위원회",
+      "list_date": "2026-12-29",
+      "date_label": "2026.12.29",
+      "subtitles": [],
+      "lead": "’26.9월말 PF 익스포저는 168.5조원*(주거용 113.5조원, 非주거용 55.1조원)으로 전분기 대비 소폭 감소(△0.3조원)하여 감소세 둔화가 지속",
+      "license_usable": true,
+      "license_label": "공공누리 제1유형(텍스트에 한함)",
+      "embargo": {
+        "available_at": "2026-12-30T06:00:00+09:00",
+        "raw": "2026. 12. 30.(수) 조간배포2026. 12. 29.(화)  09:00",
+        "rule": "조간 → 그날 06:00",
+        "certain": true
+      }
+    }
+  ]
+}
