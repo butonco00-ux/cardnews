@@ -1,0 +1,102 @@
+{
+  "kind": "news",
+  "date": "2026-12-29",
+  "set": 2,
+  "tag": "뉴스",
+  "title": "오늘의 부동산 뉴스 (2026.12.29)",
+  "date_label": "2026.12.29",
+  "news_items": [
+    {
+      "title": "‘아르뮤제자이’ 공급으로 주거 지형 변화…안산 성포동 재건축·신안...",
+      "link": "https://biz.heraldcorp.com/article/10982628?ref=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/016/0002742710?sid=101",
+      "press": "헤럴드경제",
+      "published": "2026-12-29T10:38:00+09:00",
+      "date_label": "2026.12.29 10:38",
+      "score": 9,
+      "tag": "정책"
+    },
+    {
+      "title": "부동산 PF 규제완화 내년 6월까지 연장…신규 자금 공급 지원",
+      "link": "https://www.yna.co.kr/view/AKR20261229083200002?input=1195m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016525340?sid=101",
+      "press": "연합뉴스",
+      "published": "2026-12-29T12:00:00+09:00",
+      "date_label": "2026.12.29 12:00",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "민간아파트 분양가 1년 새 2.23%↑...'힐스테이트 오송레이크센트럴 2단...",
+      "link": "https://magazine.hankyung.com/money/article/202612297884c",
+      "naver_link": "https://magazine.hankyung.com/money/article/202612297884c",
+      "press": "한국경제",
+      "published": "2026-12-29T10:38:00+09:00",
+      "date_label": "2026.12.29 10:38",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "정비사업내편즈, 갈등·기간 줄였지만… 내년 예산 전액 삭감",
+      "link": "https://www.arunews.com/news/articleView.html?idxno=71367",
+      "naver_link": "https://www.arunews.com/news/articleView.html?idxno=71367",
+      "press": "한국주택경제",
+      "published": "2026-12-29T12:56:00+09:00",
+      "date_label": "2026.12.29 12:56",
+      "score": 3,
+      "tag": "정책"
+    },
+    {
+      "title": "부동산 PF 대출 연체율 9월 말 4.58%로 상승…금융규제 완화 6개월 연장",
+      "link": "https://view.asiae.co.kr/article/2026122910500974118",
+      "naver_link": "https://n.news.naver.com/mnews/article/277/0005861994?sid=101",
+      "press": "아시아경제",
+      "published": "2026-12-29T12:00:00+09:00",
+      "date_label": "2026.12.29 12:00",
+      "score": 3,
+      "tag": "정책"
+    }
+  ],
+  "notes": [],
+  "ok": true,
+  "problems": [],
+  "cards": [
+    "cards/01.jpg",
+    "cards/02.jpg",
+    "cards/03.jpg",
+    "cards/04.jpg",
+    "cards/05.jpg",
+    "cards/06.jpg"
+  ],
+  "styles": {
+    "1": [
+      "cards/01.jpg",
+      "cards/02.jpg",
+      "cards/03.jpg",
+      "cards/04.jpg",
+      "cards/05.jpg",
+      "cards/06.jpg"
+    ],
+    "2": [
+      "cards-buto/01.jpg",
+      "cards-buto/02.jpg",
+      "cards-buto/03.jpg",
+      "cards-buto/04.jpg",
+      "cards-buto/05.jpg",
+      "cards-buto/06.jpg"
+    ]
+  },
+  "caption": "오늘의 부동산 뉴스 (2026.12.29)\n\n1. ‘아르뮤제자이’ 공급으로 주거 지형 변화…안산 성포동 재건축·신안... — 헤럴드경제\n   https://biz.heraldcorp.com/article/10982628?ref=naver\n2. 부동산 PF 규제완화 내년 6월까지 연장…신규 자금 공급 지원 — 연합뉴스\n   https://www.yna.co.kr/view/AKR20261229083200002?input=1195m\n3. 민간아파트 분양가 1년 새 2.23%↑...'힐스테이트 오송레이크센트럴 2단... — 한국경제\n   https://magazine.hankyung.com/money/article/202612297884c\n4. 정비사업내편즈, 갈등·기간 줄였지만… 내년 예산 전액 삭감 — 한국주택경제\n   https://www.arunews.com/news/articleView.html?idxno=71367\n5. 부동산 PF 대출 연체율 9월 말 4.58%로 상승…금융규제 완화 6개월 연장 — 아시아경제\n   https://view.asiae.co.kr/article/2026122910500974118\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
+  "caption_problems": [],
+  "embargo": null,
+  "license": null,
+  "badge": "",
+  "source_urls": [
+    "https://biz.heraldcorp.com/article/10982628?ref=naver",
+    "https://www.yna.co.kr/view/AKR20261229083200002?input=1195m",
+    "https://magazine.hankyung.com/money/article/202612297884c",
+    "https://www.arunews.com/news/articleView.html?idxno=71367",
+    "https://view.asiae.co.kr/article/2026122910500974118"
+  ],
+  "created_at": "2026-12-29T13:05:53.035622+09:00"
+}
