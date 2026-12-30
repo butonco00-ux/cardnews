@@ -1,0 +1,102 @@
+{
+  "kind": "news",
+  "date": "2026-12-30",
+  "set": 2,
+  "tag": "뉴스",
+  "title": "오늘의 부동산 뉴스 (2026.12.30)",
+  "date_label": "2026.12.30",
+  "news_items": [
+    {
+      "title": "[2026년 부동산 결산]대구 주택시장 긴 침체 끝나나…2027년 공급 정상화...",
+      "link": "https://biz.heraldcorp.com/article/10983634?ref=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/016/0002743180?sid=101",
+      "press": "헤럴드경제",
+      "published": "2026-12-30T09:04:00+09:00",
+      "date_label": "2026.12.30 09:04",
+      "score": 9,
+      "tag": "정책"
+    },
+    {
+      "title": "세제 개편·재초환·월세 뉴노멀…이런 부동산 시장 세계에 또 있나 [부...",
+      "link": "https://www.mk.co.kr/article/12245370",
+      "naver_link": "https://n.news.naver.com/mnews/article/009/0005784373?sid=101",
+      "press": "매일경제",
+      "published": "2026-12-29T17:57:00+09:00",
+      "date_label": "2026.12.29 17:57",
+      "score": 9,
+      "tag": "정책"
+    },
+    {
+      "title": "서울시, 민간 도심복합 용적률 500% 이내로… 용적률 완화 땐 공공주택...",
+      "link": "https://www.arunews.com/news/articleView.html?idxno=71427",
+      "naver_link": "https://www.arunews.com/news/articleView.html?idxno=71427",
+      "press": "한국주택경제",
+      "published": "2026-12-30T11:14:00+09:00",
+      "date_label": "2026.12.30 11:14",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "공공임대주택 거주자 자동차 사고 피해 지원…대구도시개발공사－자배...",
+      "link": "https://view.asiae.co.kr/article/2026123011020488022",
+      "naver_link": "https://n.news.naver.com/mnews/article/277/0005862512?sid=102",
+      "press": "아시아경제",
+      "published": "2026-12-30T11:02:00+09:00",
+      "date_label": "2026.12.30 11:02",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "주택 신속공급 점검회의 주재하는 한성숙 총리",
+      "link": "https://www.yna.co.kr/view/PYH20261230059300013?input=1196m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016527308?sid=100",
+      "press": "연합뉴스",
+      "published": "2026-12-30T10:30:00+09:00",
+      "date_label": "2026.12.30 10:30",
+      "score": 6,
+      "tag": "정책"
+    }
+  ],
+  "notes": [],
+  "ok": true,
+  "problems": [],
+  "cards": [
+    "cards/01.jpg",
+    "cards/02.jpg",
+    "cards/03.jpg",
+    "cards/04.jpg",
+    "cards/05.jpg",
+    "cards/06.jpg"
+  ],
+  "styles": {
+    "1": [
+      "cards/01.jpg",
+      "cards/02.jpg",
+      "cards/03.jpg",
+      "cards/04.jpg",
+      "cards/05.jpg",
+      "cards/06.jpg"
+    ],
+    "2": [
+      "cards-buto/01.jpg",
+      "cards-buto/02.jpg",
+      "cards-buto/03.jpg",
+      "cards-buto/04.jpg",
+      "cards-buto/05.jpg",
+      "cards-buto/06.jpg"
+    ]
+  },
+  "caption": "오늘의 부동산 뉴스 (2026.12.30)\n\n1. [2026년 부동산 결산]대구 주택시장 긴 침체 끝나나…2027년 공급 정상화... — 헤럴드경제\n   https://biz.heraldcorp.com/article/10983634?ref=naver\n2. 세제 개편·재초환·월세 뉴노멀…이런 부동산 시장 세계에 또 있나 [부... — 매일경제\n   https://www.mk.co.kr/article/12245370\n3. 서울시, 민간 도심복합 용적률 500% 이내로… 용적률 완화 땐 공공주택... — 한국주택경제\n   https://www.arunews.com/news/articleView.html?idxno=71427\n4. 공공임대주택 거주자 자동차 사고 피해 지원…대구도시개발공사－자배... — 아시아경제\n   https://view.asiae.co.kr/article/2026123011020488022\n5. 주택 신속공급 점검회의 주재하는 한성숙 총리 — 연합뉴스\n   https://www.yna.co.kr/view/PYH20261230059300013?input=1196m\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
+  "caption_problems": [],
+  "embargo": null,
+  "license": null,
+  "badge": "",
+  "source_urls": [
+    "https://biz.heraldcorp.com/article/10983634?ref=naver",
+    "https://www.mk.co.kr/article/12245370",
+    "https://www.arunews.com/news/articleView.html?idxno=71427",
+    "https://view.asiae.co.kr/article/2026123011020488022",
+    "https://www.yna.co.kr/view/PYH20261230059300013?input=1196m"
+  ],
+  "created_at": "2026-12-30T11:21:32.800218+09:00"
+}
