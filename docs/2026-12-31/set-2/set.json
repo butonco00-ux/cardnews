@@ -1,0 +1,102 @@
+{
+  "kind": "news",
+  "date": "2026-12-31",
+  "set": 2,
+  "tag": "뉴스",
+  "title": "오늘의 부동산 뉴스 (2026.12.31)",
+  "date_label": "2026.12.31",
+  "news_items": [
+    {
+      "title": "월세 1400만원 공제·1주택 종부세 공제 14억원으로 확대[새해바뀌는것...",
+      "link": "https://view.asiae.co.kr/article/2026123008404447853",
+      "naver_link": "https://n.news.naver.com/mnews/article/277/0005862980?sid=101",
+      "press": "아시아경제",
+      "published": "2026-12-31T10:00:00+09:00",
+      "date_label": "2026.12.31 10:00",
+      "score": 9,
+      "tag": "정책"
+    },
+    {
+      "title": "[신년사] 김경환 주금공 사장 “주택연금 실거주 요건 완화해 노후 안전...",
+      "link": "https://biz.heraldcorp.com/article/10985137?ref=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/016/0002743839?sid=101",
+      "press": "헤럴드경제",
+      "published": "2026-12-31T10:55:00+09:00",
+      "date_label": "2026.12.31 10:55",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "[신년사] 주금공 사장 \"생애주기별 주택금융 지원으로 주거안정 기여\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231064700002?input=1195m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016529558?sid=101",
+      "press": "연합뉴스",
+      "published": "2026-12-31T10:46:00+09:00",
+      "date_label": "2026.12.31 10:46",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "재개발·재건축 조합원 지위 승계, 무엇을 주의해야 할까[유재벌의 법으...",
+      "link": "https://magazine.hankyung.com/business/article/202612175447b",
+      "naver_link": "https://n.news.naver.com/mnews/article/050/0000115168?sid=101",
+      "press": "한국경제",
+      "published": "2026-12-31T10:45:00+09:00",
+      "date_label": "2026.12.31 10:45",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "[단독] 시세없는 ‘나홀로 아파트’…저축은행서도 주담대 쉬워진다",
+      "link": "https://www.mk.co.kr/article/12246721",
+      "naver_link": "https://n.news.naver.com/mnews/article/009/0005785140?sid=101",
+      "press": "매일경제",
+      "published": "2026-12-31T10:02:00+09:00",
+      "date_label": "2026.12.31 10:02",
+      "score": 6,
+      "tag": "정책"
+    }
+  ],
+  "notes": [],
+  "ok": true,
+  "problems": [],
+  "cards": [
+    "cards/01.jpg",
+    "cards/02.jpg",
+    "cards/03.jpg",
+    "cards/04.jpg",
+    "cards/05.jpg",
+    "cards/06.jpg"
+  ],
+  "styles": {
+    "1": [
+      "cards/01.jpg",
+      "cards/02.jpg",
+      "cards/03.jpg",
+      "cards/04.jpg",
+      "cards/05.jpg",
+      "cards/06.jpg"
+    ],
+    "2": [
+      "cards-buto/01.jpg",
+      "cards-buto/02.jpg",
+      "cards-buto/03.jpg",
+      "cards-buto/04.jpg",
+      "cards-buto/05.jpg",
+      "cards-buto/06.jpg"
+    ]
+  },
+  "caption": "오늘의 부동산 뉴스 (2026.12.31)\n\n1. 월세 1400만원 공제·1주택 종부세 공제 14억원으로 확대[새해바뀌는것... — 아시아경제\n   https://view.asiae.co.kr/article/2026123008404447853\n2. [신년사] 김경환 주금공 사장 “주택연금 실거주 요건 완화해 노후 안전... — 헤럴드경제\n   https://biz.heraldcorp.com/article/10985137?ref=naver\n3. [신년사] 주금공 사장 \"생애주기별 주택금융 지원으로 주거안정 기여\" — 연합뉴스\n   https://www.yna.co.kr/view/AKR20261231064700002?input=1195m\n4. 재개발·재건축 조합원 지위 승계, 무엇을 주의해야 할까[유재벌의 법으... — 한국경제\n   https://magazine.hankyung.com/business/article/202612175447b\n5. [단독] 시세없는 ‘나홀로 아파트’…저축은행서도 주담대 쉬워진다 — 매일경제\n   https://www.mk.co.kr/article/12246721\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
+  "caption_problems": [],
+  "embargo": null,
+  "license": null,
+  "badge": "",
+  "source_urls": [
+    "https://view.asiae.co.kr/article/2026123008404447853",
+    "https://biz.heraldcorp.com/article/10985137?ref=naver",
+    "https://www.yna.co.kr/view/AKR20261231064700002?input=1195m",
+    "https://magazine.hankyung.com/business/article/202612175447b",
+    "https://www.mk.co.kr/article/12246721"
+  ],
+  "created_at": "2026-12-31T11:04:57.657321+09:00"
+}
