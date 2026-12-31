@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-31",
+  "finished_at": "2026-12-31T15:08:11.951904+09:00",
+  "messages": [
+    {
+      "level": "warn",
+      "text": "'송승헌, 신사동 빌딩으로 680억원대…' 정리 안 함: claude 오류: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in agai"
+    },
+    {
+      "level": "warn",
+      "text": "'송승헌, 150억에 산 부동산 830…' 정리 안 함: claude 오류: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in agai"
+    },
+    {
+      "level": "warn",
+      "text": "'송승헌, 150억에 사들인 빌딩→83…' 정리 안 함: claude 오류: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in agai"
+    },
+    {
+      "level": "warn",
+      "text": "'\"반지하·신용불량 딛고\"...샘킴, …' 정리 안 함: claude 오류: Failed to authenticate: this login reached its time limit and cannot be renewed. Run `claude auth login` to sign in agai"
+    },
+    {
+      "level": "bad",
+      "text": "AI 사실 정리를 멈췄어요: claude 가 Claude 구독(claude.ai)으로 로그인돼 있지 않아요 — 요금이 생길 수 있어 멈췄어요 (추가 비용이 생기지 않게 하려는 조치예요)"
+    }
+  ]
+}

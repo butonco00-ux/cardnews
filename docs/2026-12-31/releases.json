@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-31",
+  "releases": [
+    {
+      "title": "'26년 11월 주택통계",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796149",
+      "dept": "국토교통부",
+      "list_date": "2026-12-31",
+      "date_label": "2026.12.31",
+      "subtitles": [],
+      "lead": "국토교통부(장관 홍지선)는 ’26년 11월 기준 주택 통계를 공표하였다.",
+      "license_usable": true,
+      "license_label": "공공누리 제1유형(텍스트에 한함)",
+      "embargo": {
+        "available_at": "2026-12-31T06:00:00+09:00",
+        "raw": "2026. 12. 31.(목) 06:00 이후(12. 31.(목) 석간)",
+        "rule": "적힌 시각",
+        "certain": true
+      }
+    },
+    {
+      "title": "국민 주거안정을 위한  공적임대주택 공급에 속도를 낸다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795990",
+      "dept": "국토교통부",
+      "list_date": "2026-12-30",
+      "date_label": "2026.12.30",
+      "subtitles": [
+        "든든전세주택 900호 입주자 모집… ’27년 4,500호 공급 추진",
+        "준공 후 미분양 아파트 최대 3천호 매입… 수도권 비규제지역까지 확대",
+        "공공지원 민간임대주택 3천호 규모 민간제안 공모 착수"
+      ],
+      "lead": "국토교통부(장관 홍지선)와 주택도시보증공사(사장 직무대행 최종원, 이하 ‘HUG’)는 12월 30일(수)부터 서울·경기·인천·부산에서 HUG 든든전세주택 900호의 입주자를 모집한다고 밝혔다. 이번 공고를 포함하여 올해는 작년(1,800호)의 2배 규모인 3,600호를 공급하였으며, ’27년에는 입주자 모집에 소요되는 기간을 획기적으로 단축하여 총 4,500호를 공급할 계획이다.",
+      "license_usable": true,
+      "license_label": "공공누리 제1유형(텍스트에 한함)",
+      "embargo": {
+        "available_at": "2026-12-30T11:30:00+09:00",
+        "raw": "2026. 12. 30.(수) 11:30 이후(12. 31.(목) 조간)",
+        "rule": "적힌 시각",
+        "certain": true
+      }
+    },
+    {
+      "title": "'26년 하반기 특화주택 공모사업 선정결과",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795991",
+      "dept": "국토교통부",
+      "list_date": "2026-12-30",
+      "date_label": "2026.12.30",
+      "subtitles": [],
+      "lead": "국토교통부(장관 홍지선)는 ’26년 하반기 특화주택 공모사업을 통해 전국 18건, 총 3,307호의 특화주택을 선정하였다.",
+      "license_usable": true,
+      "license_label": "공공누리 제1유형(텍스트에 한함)",
+      "embargo": {
+        "available_at": "2026-12-30T11:30:00+09:00",
+        "raw": "2026. 12. 30.(수) 11:30 이후(12. 31.(목) 조간)",
+        "rule": "적힌 시각",
+        "certain": true
+      }
+    }
+  ]
+}
