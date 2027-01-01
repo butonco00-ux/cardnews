@@ -1,0 +1,102 @@
+{
+  "kind": "news",
+  "date": "2027-01-01",
+  "set": 2,
+  "tag": "뉴스",
+  "title": "오늘의 부동산 뉴스 (2027.01.01)",
+  "date_label": "2027.01.01",
+  "news_items": [
+    {
+      "title": "홍지선 국토장관 “주택 공급 계획, 실제 착공·입주까지 챙길 것”",
+      "link": "https://www.segye.com/newsView/20270101504760?OutUrl=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/022/0004187450?sid=101",
+      "press": "세계일보",
+      "published": "2027-01-01T11:07:00+09:00",
+      "date_label": "2027.01.01 11:07",
+      "score": 9,
+      "tag": "정책"
+    },
+    {
+      "title": "[신년사]홍지선 국토부장관 \"주택공급 전격전…주거 안정 실현\"",
+      "link": "https://view.asiae.co.kr/article/2027010109270384683",
+      "naver_link": "https://n.news.naver.com/mnews/article/277/0005863282?sid=101",
+      "press": "아시아경제",
+      "published": "2027-01-01T09:27:00+09:00",
+      "date_label": "2027.01.01 09:27",
+      "score": 9,
+      "tag": "정책"
+    },
+    {
+      "title": "“오늘부터 전세대출 꽉 막힌다”…서울 아파트 실거주 안 한 1주택자 규...",
+      "link": "https://www.mk.co.kr/article/12247626",
+      "naver_link": "https://n.news.naver.com/mnews/article/009/0005785663?sid=101",
+      "press": "매일경제",
+      "published": "2027-01-01T09:01:00+09:00",
+      "date_label": "2027.01.01 09:01",
+      "score": 12,
+      "tag": "정책"
+    },
+    {
+      "title": "홍지선 장관 \"공공기관 2차 이전·주택 공급 속도전…민간 공급도 촉진...",
+      "link": "https://www.hankyung.com/article/202701014858i",
+      "naver_link": "https://n.news.naver.com/mnews/article/015/0005372154?sid=101",
+      "press": "한국경제",
+      "published": "2027-01-01T10:47:00+09:00",
+      "date_label": "2027.01.01 10:47",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "서울 아파트값 5주째 하락…전세, 99주만에 상승행진 종료(종합)",
+      "link": "https://www.yna.co.kr/view/AKR20261231082051003?input=1195m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016530497?sid=101",
+      "press": "연합뉴스",
+      "published": "2026-12-31T19:01:00+09:00",
+      "date_label": "2026.12.31 19:01",
+      "score": 6,
+      "tag": "정책"
+    }
+  ],
+  "notes": [],
+  "ok": true,
+  "problems": [],
+  "cards": [
+    "cards/01.jpg",
+    "cards/02.jpg",
+    "cards/03.jpg",
+    "cards/04.jpg",
+    "cards/05.jpg",
+    "cards/06.jpg"
+  ],
+  "styles": {
+    "1": [
+      "cards/01.jpg",
+      "cards/02.jpg",
+      "cards/03.jpg",
+      "cards/04.jpg",
+      "cards/05.jpg",
+      "cards/06.jpg"
+    ],
+    "2": [
+      "cards-buto/01.jpg",
+      "cards-buto/02.jpg",
+      "cards-buto/03.jpg",
+      "cards-buto/04.jpg",
+      "cards-buto/05.jpg",
+      "cards-buto/06.jpg"
+    ]
+  },
+  "caption": "오늘의 부동산 뉴스 (2027.01.01)\n\n1. 홍지선 국토장관 “주택 공급 계획, 실제 착공·입주까지 챙길 것” — 세계일보\n   https://www.segye.com/newsView/20270101504760?OutUrl=naver\n2. [신년사]홍지선 국토부장관 \"주택공급 전격전…주거 안정 실현\" — 아시아경제\n   https://view.asiae.co.kr/article/2027010109270384683\n3. “오늘부터 전세대출 꽉 막힌다”…서울 아파트 실거주 안 한 1주택자 규... — 매일경제\n   https://www.mk.co.kr/article/12247626\n4. 홍지선 장관 \"공공기관 2차 이전·주택 공급 속도전…민간 공급도 촉진... — 한국경제\n   https://www.hankyung.com/article/202701014858i\n5. 서울 아파트값 5주째 하락…전세, 99주만에 상승행진 종료(종합) — 연합뉴스\n   https://www.yna.co.kr/view/AKR20261231082051003?input=1195m\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
+  "caption_problems": [],
+  "embargo": null,
+  "license": null,
+  "badge": "",
+  "source_urls": [
+    "https://www.segye.com/newsView/20270101504760?OutUrl=naver",
+    "https://view.asiae.co.kr/article/2027010109270384683",
+    "https://www.mk.co.kr/article/12247626",
+    "https://www.hankyung.com/article/202701014858i",
+    "https://www.yna.co.kr/view/AKR20261231082051003?input=1195m"
+  ],
+  "created_at": "2027-01-01T11:20:32.841839+09:00"
+}
