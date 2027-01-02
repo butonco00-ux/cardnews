@@ -1,0 +1,102 @@
+{
+  "kind": "news",
+  "date": "2027-01-02",
+  "set": 2,
+  "tag": "뉴스",
+  "title": "오늘의 부동산 뉴스 (2027.01.02)",
+  "date_label": "2027.01.02",
+  "news_items": [
+    {
+      "title": "다주택자 조정대상지역 주택 양도소득세 중과 한시 완화",
+      "link": "https://www.yna.co.kr/view/PYH20270101080500013?input=1196m",
+      "naver_link": "https://n.news.naver.com/mnews/article/001/0016531657?sid=101",
+      "press": "연합뉴스",
+      "published": "2027-01-01T14:36:00+09:00",
+      "date_label": "2027.01.01 14:36",
+      "score": 12,
+      "tag": "정책"
+    },
+    {
+      "title": "40세 미만 첫 주택 취득세 300만원 감면",
+      "link": "https://www.hankyung.com/article/2027010152851",
+      "naver_link": "https://n.news.naver.com/mnews/article/015/0005372268?sid=100",
+      "press": "한국경제",
+      "published": "2027-01-01T17:54:00+09:00",
+      "date_label": "2027.01.01 17:54",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "1일부터 ‘갭투자’ 1주택자 전세대출 막힌다…기존 대출도 연장 제한",
+      "link": "https://www.segye.com/newsView/20270101506196?OutUrl=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/022/0004187488?sid=101",
+      "press": "세계일보",
+      "published": "2027-01-01T13:45:00+09:00",
+      "date_label": "2027.01.01 13:45",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "전세? 무조건 오른다…전문가 20명, 단 한 명도 이견 없었다 [2027 주택시...",
+      "link": "https://biz.heraldcorp.com/article/10985362?ref=naver",
+      "naver_link": "https://n.news.naver.com/mnews/article/016/0002744197?sid=101",
+      "press": "헤럴드경제",
+      "published": "2027-01-01T11:31:00+09:00",
+      "date_label": "2027.01.01 11:31",
+      "score": 6,
+      "tag": "정책"
+    },
+    {
+      "title": "호남 반도체 산단에 44만평 배후도시 구상…주거·교육·상업시설 집적",
+      "link": "https://view.asiae.co.kr/article/2027010209352601551",
+      "naver_link": "https://n.news.naver.com/mnews/article/277/0005863424?sid=102",
+      "press": "아시아경제",
+      "published": "2027-01-02T09:35:00+09:00",
+      "date_label": "2027.01.02 09:35",
+      "score": 3,
+      "tag": "정책"
+    }
+  ],
+  "notes": [],
+  "ok": true,
+  "problems": [],
+  "cards": [
+    "cards/01.jpg",
+    "cards/02.jpg",
+    "cards/03.jpg",
+    "cards/04.jpg",
+    "cards/05.jpg",
+    "cards/06.jpg"
+  ],
+  "styles": {
+    "1": [
+      "cards/01.jpg",
+      "cards/02.jpg",
+      "cards/03.jpg",
+      "cards/04.jpg",
+      "cards/05.jpg",
+      "cards/06.jpg"
+    ],
+    "2": [
+      "cards-buto/01.jpg",
+      "cards-buto/02.jpg",
+      "cards-buto/03.jpg",
+      "cards-buto/04.jpg",
+      "cards-buto/05.jpg",
+      "cards-buto/06.jpg"
+    ]
+  },
+  "caption": "오늘의 부동산 뉴스 (2027.01.02)\n\n1. 다주택자 조정대상지역 주택 양도소득세 중과 한시 완화 — 연합뉴스\n   https://www.yna.co.kr/view/PYH20270101080500013?input=1196m\n2. 40세 미만 첫 주택 취득세 300만원 감면 — 한국경제\n   https://www.hankyung.com/article/2027010152851\n3. 1일부터 ‘갭투자’ 1주택자 전세대출 막힌다…기존 대출도 연장 제한 — 세계일보\n   https://www.segye.com/newsView/20270101506196?OutUrl=naver\n4. 전세? 무조건 오른다…전문가 20명, 단 한 명도 이견 없었다 [2027 주택시... — 헤럴드경제\n   https://biz.heraldcorp.com/article/10985362?ref=naver\n5. 호남 반도체 산단에 44만평 배후도시 구상…주거·교육·상업시설 집적 — 아시아경제\n   https://view.asiae.co.kr/article/2027010209352601551\n\n기사 제목·언론사만 소개하며, 기사 저작권은 각 언론사에 있습니다.\n\n#부동산 #부동산정책 #부동산세금 #부동산뉴스 #공인중개사",
+  "caption_problems": [],
+  "embargo": null,
+  "license": null,
+  "badge": "",
+  "source_urls": [
+    "https://www.yna.co.kr/view/PYH20270101080500013?input=1196m",
+    "https://www.hankyung.com/article/2027010152851",
+    "https://www.segye.com/newsView/20270101506196?OutUrl=naver",
+    "https://biz.heraldcorp.com/article/10985362?ref=naver",
+    "https://view.asiae.co.kr/article/2027010209352601551"
+  ],
+  "created_at": "2027-01-02T11:21:37.703132+09:00"
+}
